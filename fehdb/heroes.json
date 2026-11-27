@@ -2828,6 +2828,45 @@
     "dfKey": 5,
     "vistaKey": 1
   },
+  "Líf - Deadly Miracle": {
+    "id": "Líf - Deadly Miracle",
+    "title": "篡位的死之王",
+    "name": "利布",
+    "rarity": [5],
+    "colorType": "green",
+    "weaponType": "green-axe",
+    "moveType": "cavalry",
+    "pool": "chosen",
+    "blesser": "chosen",
+    "blessing": "earth-clash",
+    "bst": 220,
+    "appearsIn": ["Heroes"],
+    "releaseDate": "2026-11-16",
+    "stats": {
+      "5": {
+        "hp": [36, 40, 43],
+        "atk": [47, 50, 54],
+        "spd": [26, 30, 33],
+        "def": [46, 49, 53],
+        "res": [29, 32, 35]
+      },
+      "5-1": {
+        "hp": 18,
+        "atk": 11,
+        "spd": 8,
+        "def": 10,
+        "res": 8
+      }
+    },
+    "assets": ["atk", "def"],
+    "flaws": ["hp", "spd"],
+    "statMin": 201,
+    "statMax": 205,
+    "book": 10,
+    "ver": "10.11",
+    "dfKey": 9,
+    "vistaKey": 2
+  },
   "Thrasir - Omnicidal Witch": {
     "id": "Thrasir - Omnicidal Witch",
     "title": "滅絕的魔女",
@@ -6689,6 +6728,44 @@
     "ver": "10.0",
     "dfKey": 8,
     "vistaKey": 1
+  },
+  "Fimbulvetr - The Bitter End": {
+    "id": "Fimbulvetr - The Bitter End",
+    "title": "滅世之冬",
+    "name": "芬布爾維特",
+    "rarity": [5],
+    "colorType": "white",
+    "weaponType": "white-tome",
+    "moveType": "infantry",
+    "pool": "mythic",
+    "blesser": "mythic",
+    "blessing": "dark-atk-2",
+    "appearsIn": ["Heroes"],
+    "releaseDate": "2026-11-16",
+    "stats": {
+      "5": {
+        "hp": [37, 41, 44],
+        "atk": [47, 50, 54],
+        "spd": [28, 32, 35],
+        "def": [46, 49, 53],
+        "res": [23, 27, 30]
+      },
+      "5-1": {
+        "hp": 19,
+        "atk": 11,
+        "spd": 10,
+        "def": 10,
+        "res": 5
+      }
+    },
+    "assets": ["atk", "def"],
+    "flaws": ["hp", "spd", "res"],
+    "statMin": 199,
+    "statMax": 200,
+    "book": 10,
+    "ver": "10.11",
+    "dfKey": 9,
+    "vistaKey": 2
   },
   "Jörmungandr - Dormant God": {
     "id": "Jörmungandr - Dormant God",

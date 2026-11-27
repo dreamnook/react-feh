@@ -16124,6 +16124,19 @@
     "skillB": { "Distant Breath": { "sp": 400, "rarity": 5 } },
     "skillC": { "D/R Tenet Imbue": { "sp": 300, "rarity": 5 } }
   },
+  "Fimbulvetr - The Bitter End": {
+    "score": 460,
+    "scoreTotal": 1104,
+    "poolRarity": 5,
+    "pool": "mythic",
+    "sp": 500,
+    "spTotal": 1200,
+    "feather": 1000,
+    "bst": 199,
+    "special": { "Comet": { "sp": 500, "rarity": 5 } },
+    "skillB": { "Dim Smash": { "sp": 400, "rarity": 5 } },
+    "skillC": { "Silence Ward L": { "sp": 300, "rarity": 5 } }
+  },
   "Cai - Child of Ribeira": {
     "score": 460,
     "scoreTotal": 1104,
@@ -16175,6 +16188,19 @@
     "special": { "Archrival": { "sp": 500, "rarity": 5 } },
     "skillA": { "Blue-Sky Gust": { "sp": 300, "rarity": 5 } },
     "skillB": { "Blue-Sky Wyvern": { "sp": 400, "rarity": 5 } }
+  },
+  "Líf - Deadly Miracle": {
+    "score": 460,
+    "scoreTotal": 1104,
+    "poolRarity": 5,
+    "pool": "chosen",
+    "sp": 500,
+    "spTotal": 1200,
+    "feather": 1000,
+    "bst": 220,
+    "special": { "Fire Edge": { "sp": 500, "rarity": 5 } },
+    "skillA": { "A/D Foresight Nix": { "sp": 300, "rarity": 5 } },
+    "skillB": { "No Risk...": { "sp": 400, "rarity": 5 } }
   },
   "Lyon - Twilight Amends": {
     "score": 460,

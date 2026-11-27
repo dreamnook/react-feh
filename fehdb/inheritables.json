@@ -5111,7 +5111,8 @@
             "Hræsvelgr - Quieting Blade",
             "Baldr - Celestial Sun God",
             "Elm - Retainer to Embla",
-            "Lyn - Plains Wind"
+            "Lyn - Plains Wind",
+            "Fimbulvetr - The Bitter End"
           ]
         },
         "special": {
@@ -5224,6 +5225,7 @@
           "5": ["Lute - Limitless Curiosity", "Anna - Covert Command"]
         },
         "legendary": { "5": ["Lyon - Twilight Amends"] },
+        "mythic": { "5": ["Fimbulvetr - The Bitter End"] },
         "special": { "5": ["Shez - Covert Mercenary", "Tharja - Dour Cheer"] },
         "duo": { "5": ["Freyja - Parallel Hearts", "Ash - Divergent Brides"] }
       },
@@ -5908,6 +5910,7 @@
             "Jörmungandr - Dormant God"
           ]
         },
+        "chosen": { "5": ["Líf - Deadly Miracle"] },
         "vista": {
           "5": ["Dietrich - Alluring Killer", "Leda - Rose of Caelus"]
         },
@@ -6084,6 +6087,13 @@
       "name": "破壞強擊",
       "sp": 500,
       "rules": "learner.wielder"
+    },
+    "Fire Edge": {
+      "pool": { "chosen": { "5": ["Líf - Deadly Miracle"] } },
+      "id": "Fire Edge",
+      "name": "炎鋒",
+      "sp": 500,
+      "rules": "learner.cavalry-flying-not-staff"
     },
     "Iceberg": {
       "pool": {
@@ -10272,6 +10282,7 @@
     },
     "AR-O Atk/Def 3": {
       "pool": {
+        "chosen": { "5": ["Líf - Deadly Miracle"] },
         "special": {
           "5": ["Lukas - Buffet for One", "Chrom - Revitalized Fate"]
         }
@@ -10299,7 +10310,10 @@
       "icon": "skillA/A_S_Foresight_Nix"
     },
     "A/D Foresight Nix": {
-      "pool": { "special": { "5": ["Chrom - Revitalized Fate"] } },
+      "pool": {
+        "chosen": { "5": ["Líf - Deadly Miracle"] },
+        "special": { "5": ["Chrom - Revitalized Fate"] }
+      },
       "id": "A/D Foresight Nix",
       "name": "攻擊防守的預知逆用",
       "sp": 300,
@@ -12204,6 +12218,7 @@
           "5": ["Harken - Troubled Warrior", "Sigurd - Legacy of Justice"]
         },
         "grail": { "5": ["Validar - Fell Architect"] },
+        "chosen": { "5": ["Líf - Deadly Miracle"] },
         "duo": { "5": ["Shamir - Heartbeats United"] }
       },
       "id": "Brash Assault 3",
@@ -12222,7 +12237,10 @@
       "icon": "skillB/Brash_Assault_4"
     },
     "No Risk...": {
-      "pool": { "#": { "5": ["Sigurd - Legacy of Justice"] } },
+      "pool": {
+        "#": { "5": ["Sigurd - Legacy of Justice"] },
+        "chosen": { "5": ["Líf - Deadly Miracle"] }
+      },
       "id": "No Risk...",
       "name": "不入虎穴，焉得虎子",
       "sp": 400,
@@ -13018,7 +13036,8 @@
         "#": {
           "3": ["Ares - Black Knight"],
           "5": ["Niðavellir - Founding King"]
-        }
+        },
+        "mythic": { "5": ["Fimbulvetr - The Bitter End"] }
       },
       "id": "Seal Def/Res 2",
       "name": "防守魔防封印2",
@@ -16601,7 +16620,11 @@
       "rules": "learner.infantry-armored"
     },
     "Dim Smash": {
-      "pool": { "mythic": { "5": ["Seiðr - Hope Reborn"] } },
+      "pool": {
+        "mythic": {
+          "5": ["Seiðr - Hope Reborn", "Fimbulvetr - The Bitter End"]
+        }
+      },
       "id": "Dim Smash",
       "name": "全封印・柵欄",
       "sp": 400,
@@ -21077,7 +21100,8 @@
     "Silence Ward 3": {
       "pool": {
         "#": { "5": ["Claud - Priest of Edda"] },
-        "emblem": { "5": ["Micaiah - Of Dawn"] }
+        "emblem": { "5": ["Micaiah - Of Dawn"] },
+        "mythic": { "5": ["Fimbulvetr - The Bitter End"] }
       },
       "id": "Silence Ward 3",
       "name": "沉默防禦3",
@@ -21094,6 +21118,14 @@
       "name": "沉默防禦4",
       "sp": 300,
       "icon": "skillC/Silence_Ward_4",
+      "rules": "learner.infantry-armored-flying-ranged-res-dmger"
+    },
+    "Silence Ward L": {
+      "pool": { "mythic": { "5": ["Fimbulvetr - The Bitter End"] } },
+      "id": "Silence Ward L",
+      "name": "沉默防禦・廣",
+      "sp": 300,
+      "icon": "skillC/Silence_Ward_L",
       "rules": "learner.infantry-armored-flying-ranged-res-dmger"
     },
     "Instruct 3": {

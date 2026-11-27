@@ -990,6 +990,14 @@
     "icon": "skillC/Homeland_Vow",
     "last": true
   },
+  "In Hel's Name": {
+    "id": "In Hel's Name",
+    "name": "以死之王之名",
+    "sp": 300,
+    "exclusive": ["Líf - Deadly Miracle"],
+    "icon": "skillC/In_Hel's_Name",
+    "last": true
+  },
   "Breath of Life 1": {
     "id": "Breath of Life 1",
     "name": "生命氣息1",
@@ -5194,6 +5202,15 @@
     "prev": ["Silence Ward 3"],
     "rules": "learner.infantry-armored-flying-ranged-res-dmger",
     "icon": "skillC/Silence_Ward_4",
+    "last": true
+  },
+  "Silence Ward L": {
+    "id": "Silence Ward L",
+    "name": "沉默防禦・廣",
+    "sp": 300,
+    "prev": ["Silence Ward 3"],
+    "rules": "learner.infantry-armored-flying-ranged-res-dmger",
+    "icon": "skillC/Silence_Ward_L",
     "last": true
   },
   "Instruct 1": {

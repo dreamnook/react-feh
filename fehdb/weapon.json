@@ -14403,6 +14403,16 @@
       "exclusive": ["Hector - Of Strength"],
       "last": true
     },
+    "Chosen Scythe": {
+      "id": "Chosen Scythe",
+      "name": "死亡救世之鐮",
+      "mt": 16,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Silver Axe"],
+      "exclusive": ["Líf - Deadly Miracle"],
+      "last": true
+    },
     "Arcane Downfall": {
       "id": "Arcane Downfall",
       "name": "魔器・絕死赫爾",
@@ -34205,6 +34215,16 @@
       "sp": 400,
       "prev": ["Atlas"],
       "exclusive": ["Gullveig - Seer Reborn"],
+      "last": true
+    },
+    "Bitter Winter": {
+      "id": "Bitter Winter",
+      "name": "滅世之冬",
+      "mt": 14,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Atlas"],
+      "exclusive": ["Fimbulvetr - The Bitter End"],
       "last": true
     },
     "Arcane Duck Pail": {

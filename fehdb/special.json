@@ -1437,6 +1437,15 @@
     "rules": "learner.wielder",
     "last": true
   },
+  "Fire Edge": {
+    "id": "Fire Edge",
+    "name": "炎鋒",
+    "sp": 500,
+    "cd": 5,
+    "prev": ["Ignis"],
+    "rules": "learner.cavalry-flying-not-staff",
+    "last": true
+  },
   "Chilling Wind": {
     "id": "Chilling Wind",
     "name": "冰點",
