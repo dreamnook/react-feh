@@ -4001,6 +4001,7 @@
           ]
         },
         "grail": { "4": ["Ignatz - Snowscape Artist"] },
+        "attuned": { "5": ["Alvíg - Past-Trekker"] },
         "mythic": { "5": ["Heiðr - Innocent Goddess"] },
         "special": {
           "5": [
@@ -4032,6 +4033,7 @@
             "Anna - Secret Seller"
           ]
         },
+        "attuned": { "5": ["Alvíg - Past-Trekker"] },
         "special": {
           "5": [
             "Ursula - Clear-Blue Crow",
@@ -4787,7 +4789,8 @@
             "Linus - Mad Dog",
             "Xane - Fickle Dragon",
             "Anna - Secret Charmer",
-            "Takumi - Troubled Heart"
+            "Takumi - Troubled Heart",
+            "Zelgius - Ninja Knight"
           ]
         },
         "ascended": {
@@ -4840,7 +4843,6 @@
             "Ryoma - Samurai at Ease",
             "Fae - Holiday Dear",
             "Katarina - Torchlit Wanderer",
-            "Zelgius - Ninja Knight",
             "Tharja - Shadow Ninja",
             "Yunaka - Spirited Envoy",
             "Mia - Summer Slice",
@@ -5102,7 +5104,9 @@
           "5": [
             "Leif - Unifier of Thracia",
             "Ayra - Supreme Astra",
-            "Lyon - Twilight Amends"
+            "Lyon - Twilight Amends",
+            "Edelgard - Sharpest Claws",
+            "Dimitri - Echoing Roar"
           ]
         },
         "mythic": {
@@ -5277,6 +5281,20 @@
       "name": "疾風迅雷・霞",
       "sp": 500,
       "rules": "learner.cavalry-flying-melee-def-dmger"
+    },
+    "Slashing Wind": {
+      "pool": { "legendary": { "5": ["Dimitri - Echoing Roar"] } },
+      "id": "Slashing Wind",
+      "name": "爪牙一閃・疾風",
+      "sp": 500,
+      "rules": "beast"
+    },
+    "Slashing Earth": {
+      "pool": { "legendary": { "5": ["Edelgard - Sharpest Claws"] } },
+      "id": "Slashing Earth",
+      "name": "爪牙一閃・大地",
+      "sp": 500,
+      "rules": "beast"
     },
     "Deadeye": {
       "pool": {
@@ -5524,7 +5542,9 @@
         "rearmed": {
           "5": ["Lysithea - Duality Prodigy", "Robin - Onsen Tactician"]
         },
-        "attuned": { "5": ["Lachesis - Loving Sister"] },
+        "attuned": {
+          "5": ["Lachesis - Loving Sister", "Alvíg - Past-Trekker"]
+        },
         "emblem": { "5": ["Corrin - Of Fates"] },
         "entwined": {
           "5": ["Sharena - Borrowed Divinity", "Cai - Child of Ribeira"]
@@ -5679,6 +5699,7 @@
         "rearmed": {
           "5": ["Lysithea - Duality Prodigy", "Robin - Onsen Tactician"]
         },
+        "attuned": { "5": ["Alvíg - Past-Trekker"] },
         "mythic": { "5": ["Gróa - Future Daughter"] },
         "special": { "5": ["Ivy - Icy Insight"] },
         "duo": { "5": ["Kurt - Light Seekers"] },
@@ -8691,7 +8712,7 @@
             "Byleth - Tested Professor"
           ]
         },
-        "grail": { "4": ["Ash - Earnest Greetings"] },
+        "grail": { "4": ["Ash - Earnest Greetings", "Zelgius - Ninja Knight"] },
         "rearmed": {
           "5": ["Ganglöt - Death Anew", "Machyua - Blade of Gales"]
         },
@@ -8730,7 +8751,6 @@
             "Corrin - Celestial Sorcerer",
             "Ike - Stalwart Heart",
             "Sothis - Silver Specter",
-            "Zelgius - Ninja Knight",
             "Black Knight - The Night's Blade",
             "Ike - Desert Mercenary",
             "Askr - Open Harvest"
@@ -8826,7 +8846,7 @@
       "rules": "melee"
     },
     "Distant D/R Solo": {
-      "pool": { "special": { "5": ["Zelgius - Ninja Knight"] } },
+      "pool": { "grail": { "5": ["Zelgius - Ninja Knight"] } },
       "id": "Distant D/R Solo",
       "name": "遠反・防守魔防孤軍",
       "sp": 300,
@@ -12262,6 +12282,7 @@
         "grail": { "5": ["Leo - Extra Tomatoes"] },
         "rearmed": { "5": ["Ganglöt - Death Anew"] },
         "emblem": { "5": ["Ike - Of Radiance", "Edelgard - Of Rivals"] },
+        "legendary": { "5": ["Edelgard - Sharpest Claws"] },
         "special": {
           "5": [
             "Xander - Dancing Knight",
@@ -12289,6 +12310,7 @@
     "Patience": {
       "pool": {
         "emblem": { "5": ["Ike - Of Radiance", "Edelgard - Of Rivals"] },
+        "legendary": { "5": ["Edelgard - Sharpest Claws"] },
         "special": { "5": ["Ike - Full-Tilt Merc"] },
         "harmonized": {
           "5": ["Ike - Zealous Inheritors", "Hector - Into the Fray"]
@@ -12481,7 +12503,10 @@
             "Alear - Red Days Past"
           ]
         },
-        "grail": { "5": ["Murdock - Loyal General"] },
+        "grail": {
+          "4": ["Zelgius - Ninja Knight"],
+          "5": ["Murdock - Loyal General"]
+        },
         "rearmed": { "5": ["Vanitas - Hollow God"] },
         "mythic": { "5": ["Sombron - Fell Dragon King"] },
         "special": {
@@ -12491,7 +12516,6 @@
             "Felicia - Off the Menu",
             "Ike - Stalwart Heart",
             "Sothis - Silver Specter",
-            "Zelgius - Ninja Knight",
             "Black Knight - The Night's Blade"
           ]
         }
@@ -12504,9 +12528,8 @@
     },
     "Special Fighter 4": {
       "pool": {
-        "special": {
-          "5": ["Zelgius - Ninja Knight", "Black Knight - The Night's Blade"]
-        }
+        "grail": { "5": ["Zelgius - Ninja Knight"] },
+        "special": { "5": ["Black Knight - The Night's Blade"] }
       },
       "id": "Special Fighter 4",
       "name": "奧義隊形4",
@@ -14763,7 +14786,10 @@
       "rules": "not.white-staff"
     },
     "Res Feint 3": {
-      "pool": { "special": { "5": ["Mist - Purest Spirit"] } },
+      "pool": {
+        "attuned": { "5": ["Alvíg - Past-Trekker"] },
+        "special": { "5": ["Mist - Purest Spirit"] }
+      },
       "id": "Res Feint 3",
       "name": "魔防共謀3",
       "sp": 240,
@@ -14776,6 +14802,14 @@
       "name": "速度防守的團結",
       "sp": 400,
       "icon": "skillB/Spd_Def_Union",
+      "rules": "not.white-staff"
+    },
+    "Spd/Res Union": {
+      "pool": { "attuned": { "5": ["Alvíg - Past-Trekker"] } },
+      "id": "Spd/Res Union",
+      "name": "速度魔防的團結",
+      "sp": 400,
+      "icon": "skillB/Spd_Res_Union",
       "rules": "not.white-staff"
     },
     "Atk/Spd Ruse 3": {
@@ -16512,7 +16546,11 @@
         "attuned": { "5": ["Alm - Powerful Resolve"] },
         "emblem": { "5": ["Lyn - Of Blazing"] },
         "legendary": {
-          "5": ["Ayra - Supreme Astra", "Hinoka - Thundering Wings"]
+          "5": [
+            "Ayra - Supreme Astra",
+            "Hinoka - Thundering Wings",
+            "Dimitri - Echoing Roar"
+          ]
         },
         "special": {
           "4": ["Janaff - Treat or Talon"],
@@ -16544,6 +16582,7 @@
     "A/S Taker Burst": {
       "pool": {
         "rearmed": { "5": ["Alear - Casual Duelist"] },
+        "legendary": { "5": ["Dimitri - Echoing Roar"] },
         "special": { "5": ["Sharena - Sea of Hope", "Shamir - Sniper's Path"] }
       },
       "id": "A/S Taker Burst",
@@ -20764,10 +20803,11 @@
     },
     "Assault Troop 3": {
       "pool": {
-        "grail": { "5": ["Raphael - Beast of Leicester"] },
-        "special": {
-          "5": ["Zelgius - Ninja Knight", "Edelgard - Adorned Eagle"]
+        "grail": {
+          "4": ["Zelgius - Ninja Knight"],
+          "5": ["Raphael - Beast of Leicester"]
         },
+        "special": { "5": ["Edelgard - Adorned Eagle"] },
         "harmonized": { "5": ["Edelgard - Sun Empresses"] }
       },
       "id": "Assault Troop 3",
@@ -20873,7 +20913,13 @@
       "pool": {
         "grail": { "4": ["Anna - Secret Charmer"] },
         "rearmed": { "5": ["Tibarn - Storm King"] },
-        "legendary": { "5": ["Xander - Gallant King"] },
+        "legendary": {
+          "5": [
+            "Xander - Gallant King",
+            "Edelgard - Sharpest Claws",
+            "Dimitri - Echoing Roar"
+          ]
+        },
         "mythic": {
           "5": [
             "Nerþuz - God of the Land",
@@ -20915,11 +20961,22 @@
       "rules": "beast"
     },
     "Dark Beast Agility": {
-      "pool": { "rearmed": { "5": ["Tibarn - Storm King"] } },
+      "pool": {
+        "rearmed": { "5": ["Tibarn - Storm King"] },
+        "legendary": { "5": ["Dimitri - Echoing Roar"] }
+      },
       "id": "Dark Beast Agility",
       "name": "暗獸・敏捷",
       "sp": 300,
       "icon": "skillC/Dark_Beast_Agility",
+      "rules": "beast"
+    },
+    "Dark A/D Rival": {
+      "pool": { "legendary": { "5": ["Edelgard - Sharpest Claws"] } },
+      "id": "Dark A/D Rival",
+      "name": "暗獸・攻防對抗",
+      "sp": 300,
+      "icon": "skillC/Dark_A_D_Rival",
       "rules": "beast"
     },
     "Canto Control 3": {
@@ -21129,14 +21186,20 @@
       "rules": "learner.infantry-armored-flying-ranged-res-dmger"
     },
     "Instruct 3": {
-      "pool": { "emblem": { "5": ["Byleth - Of the Academy"] } },
+      "pool": {
+        "attuned": { "5": ["Alvíg - Past-Trekker"] },
+        "emblem": { "5": ["Byleth - Of the Academy"] }
+      },
       "id": "Instruct 3",
       "name": "指導3",
       "sp": 240,
       "icon": "skillC/Instruct_3"
     },
     "Instruct 4": {
-      "pool": { "emblem": { "5": ["Byleth - Of the Academy"] } },
+      "pool": {
+        "attuned": { "5": ["Alvíg - Past-Trekker"] },
+        "emblem": { "5": ["Byleth - Of the Academy"] }
+      },
       "id": "Instruct 4",
       "name": "指導4",
       "sp": 300,
@@ -21426,6 +21489,14 @@
       "sp": 0,
       "icon": "skillX/Go_No_Sen_Echo",
       "rules": "melee"
+    },
+    "Favor Echo": {
+      "pool": { "attuned": { "5": ["Alvíg - Past-Trekker"] } },
+      "id": "Favor Echo",
+      "name": "響・共鳴",
+      "sp": 0,
+      "icon": "skillX/Favor_Echo",
+      "rules": "not.white-staff"
     },
     "Null C-Disrupt E": {
       "pool": { "attuned": { "5": ["Eirika - Resolute Princess"] } },

@@ -1173,6 +1173,24 @@
     "rules": "learner.cavalry-flying-melee-def-dmger",
     "last": true
   },
+  "Slashing Wind": {
+    "id": "Slashing Wind",
+    "name": "爪牙一閃・疾風",
+    "sp": 500,
+    "cd": 5,
+    "prev": ["Astra"],
+    "rules": "beast",
+    "last": true
+  },
+  "Slashing Earth": {
+    "id": "Slashing Earth",
+    "name": "爪牙一閃・大地",
+    "sp": 500,
+    "cd": 5,
+    "prev": ["Astra"],
+    "rules": "beast",
+    "last": true
+  },
   "Deadeye": {
     "id": "Deadeye",
     "name": "狙擊",

@@ -61,6 +61,14 @@
     "icon": "skillX/Go_No_Sen_Echo",
     "last": true
   },
+  "Favor Echo": {
+    "id": "Favor Echo",
+    "name": "響・共鳴",
+    "sp": 0,
+    "rules": "not.white-staff",
+    "icon": "skillX/Favor_Echo",
+    "last": true
+  },
   "Null C-Disrupt E": {
     "id": "Null C-Disrupt E",
     "name": "響・識破無法反擊",

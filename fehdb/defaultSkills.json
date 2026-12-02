@@ -4008,6 +4008,42 @@
       "Shadow Shift X": 5
     }
   },
+  "Alvíg - Past-Trekker": {
+    "weapon": {
+      "Flux": 1,
+      "Ruin": 2,
+      "Fenrir": 4,
+      "Alvíg": 5
+    },
+    "assist": {
+      "Rally Speed": 4,
+      "Rally Atk/Spd": 4,
+      "Rally Atk/Spd+": 5
+    },
+    "special": {
+      "Dragon Gaze": 4,
+      "Dragon Fang": 4,
+      "Logic": 5
+    },
+    "skillA": {
+      "Future's Light": 5
+    },
+    "skillB": {
+      "Res Feint 1": 2,
+      "Res Feint 2": 3,
+      "Res Feint 3": 4,
+      "Spd/Res Union": 5
+    },
+    "skillC": {
+      "Instruct 1": 2,
+      "Instruct 2": 3,
+      "Instruct 3": 4,
+      "Instruct 4": 5
+    },
+    "skillX": {
+      "Favor Echo": 5
+    }
+  },
   "Nerþuz - God of the Land": {
     "weapon": {
       "Whelp (Cavalry)": 1,
@@ -30924,6 +30960,34 @@
       "A/D Briar P Save": 5
     }
   },
+  "Edelgard - Sharpest Claws": {
+    "weapon": {
+      "Whelp (Armored)": 1,
+      "Yearling (Arm.)": 2,
+      "Adult (Armored)": 4,
+      "Black Eagle Claw": 5
+    },
+    "special": {
+      "Night Sky": 4,
+      "Astra": 4,
+      "Slashing Earth": 5
+    },
+    "skillA": {
+      "World-Changer": 5
+    },
+    "skillB": {
+      "Quick Riposte 1": 2,
+      "Quick Riposte 2": 3,
+      "Quick Riposte 3": 4,
+      "Patience": 5
+    },
+    "skillC": {
+      "C Feud 1": 2,
+      "C Feud 2": 3,
+      "C Feud 3": 4,
+      "Dark A/D Rival": 5
+    }
+  },
   "Hubert - Sinister Servant": {
     "weapon": {
       "Flux": 1,
@@ -31607,6 +31671,34 @@
       "Spd/Def Oath 2": 3,
       "Spd/Def Oath 3": 4,
       "S/D Tenet Hone": 5
+    }
+  },
+  "Dimitri - Echoing Roar": {
+    "weapon": {
+      "Whelp (Infantry)": 1,
+      "Yearling (Infantry)": 2,
+      "Adult (Infantry)": 4,
+      "Blue Lion Fang": 5
+    },
+    "special": {
+      "Night Sky": 4,
+      "Astra": 4,
+      "Slashing Wind": 5
+    },
+    "skillA": {
+      "Vengeful Desire": 5
+    },
+    "skillB": {
+      "Speedtaker 1": 2,
+      "Speedtaker 2": 3,
+      "Speedtaker 3": 4,
+      "A/S Taker Burst": 5
+    },
+    "skillC": {
+      "C Feud 1": 2,
+      "C Feud 2": 3,
+      "C Feud 3": 4,
+      "Dark Beast Agility": 5
     }
   },
   "Dedue - Dimitri's Vassal": {

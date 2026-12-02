@@ -4255,6 +4255,14 @@
     "icon": "skillB/Spd_Def_Union",
     "last": true
   },
+  "Spd/Res Union": {
+    "id": "Spd/Res Union",
+    "name": "速度魔防的團結",
+    "sp": 400,
+    "rules": "not.white-staff",
+    "icon": "skillB/Spd_Res_Union",
+    "last": true
+  },
   "Atk/Spd Ruse 1": {
     "id": "Atk/Spd Ruse 1",
     "name": "攻擊速度大共謀1",

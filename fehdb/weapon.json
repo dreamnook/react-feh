@@ -25070,6 +25070,26 @@
       "exclusive": ["Janaff - Treat or Talon"],
       "last": true
     },
+    "Black Eagle Claw": {
+      "id": "Black Eagle Claw",
+      "name": "黑鷲的鉤爪",
+      "mt": 14,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Adult (Armored)"],
+      "exclusive": ["Edelgard - Sharpest Claws"],
+      "last": true
+    },
+    "Blue Lion Fang": {
+      "id": "Blue Lion Fang",
+      "name": "青獅子的爪牙",
+      "mt": 14,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Adult (Infantry)"],
+      "exclusive": ["Dimitri - Echoing Roar"],
+      "last": true
+    },
     "Arcane Nihility": {
       "id": "Arcane Nihility",
       "name": "魔器・虛無之角",
@@ -27073,6 +27093,16 @@
       "sp": 400,
       "prev": ["Bolganone"],
       "exclusive": ["Kurt - Light Seekers"],
+      "last": true
+    },
+    "Alvíg": {
+      "id": "Alvíg",
+      "name": "阿爾溫格",
+      "mt": 14,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Fenrir"],
+      "exclusive": ["Alvíg - Past-Trekker"],
       "last": true
     },
     "Arcane Eclipse": {

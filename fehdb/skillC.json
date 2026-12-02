@@ -4961,6 +4961,14 @@
     "icon": "skillC/Dark_Beast_Agility",
     "last": true
   },
+  "Dark A/D Rival": {
+    "id": "Dark A/D Rival",
+    "name": "暗獸・攻防對抗",
+    "sp": 300,
+    "rules": "beast",
+    "icon": "skillC/Dark_A_D_Rival",
+    "last": true
+  },
   "Canto Control 1": {
     "id": "Canto Control 1",
     "name": "再移動限制1",
@@ -5208,8 +5216,8 @@
     "id": "Silence Ward L",
     "name": "沉默防禦・廣",
     "sp": 300,
-    "prev": ["Silence Ward 3"],
     "rules": "learner.infantry-armored-flying-ranged-res-dmger",
+    "prev": ["Silence Ward 3"],
     "icon": "skillC/Silence_Ward_L",
     "last": true
   },

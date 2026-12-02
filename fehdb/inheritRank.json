@@ -11227,6 +11227,20 @@
     "skillB": { "Savvy Fighter 3": { "sp": 240, "rarity": 4 } },
     "skillC": { "A/S Far Save 3": { "sp": 300, "rarity": 5 } }
   },
+  "Zelgius - Ninja Knight": {
+    "score": 299,
+    "scoreTotal": 840,
+    "poolRarity": 4,
+    "pool": "grail",
+    "sp": 300,
+    "spTotal": 1040,
+    "feather": 300,
+    "bst": 201,
+    "special": { "Luna": { "sp": 200, "rarity": 4 } },
+    "skillA": { "Distant D/R Solo": { "sp": 300, "rarity": 5 } },
+    "skillB": { "Special Fighter 4": { "sp": 300, "rarity": 5 } },
+    "skillC": { "Assault Troop 3": { "sp": 240, "rarity": 4 } }
+  },
   "Ninian - Frozen Heart": {
     "score": 300,
     "scoreTotal": 840,
@@ -15958,20 +15972,6 @@
     "skillB": { "Sabotage A/R 3": { "sp": 300, "rarity": 5 } },
     "skillC": { "Canto Control 3": { "sp": 240, "rarity": 5 } }
   },
-  "Zelgius - Ninja Knight": {
-    "score": 318,
-    "scoreTotal": 1102,
-    "poolRarity": 5,
-    "pool": "special",
-    "sp": 300,
-    "spTotal": 1040,
-    "feather": 1000,
-    "bst": 201,
-    "special": { "Luna": { "sp": 200, "rarity": 5 } },
-    "skillA": { "Distant D/R Solo": { "sp": 300, "rarity": 5 } },
-    "skillB": { "Special Fighter 4": { "sp": 300, "rarity": 5 } },
-    "skillC": { "Assault Troop 3": { "sp": 240, "rarity": 5 } }
-  },
   "Shinon - Sharptongue Ninja": {
     "score": 530,
     "scoreTotal": 1102,
@@ -16214,6 +16214,32 @@
     "special": { "Comet": { "sp": 500, "rarity": 5 } },
     "skillB": { "Atk/Res Unrest": { "sp": 400, "rarity": 5 } },
     "skillC": { "Pulse Up: Ploy": { "sp": 300, "rarity": 5 } }
+  },
+  "Edelgard - Sharpest Claws": {
+    "score": 460,
+    "scoreTotal": 1104,
+    "poolRarity": 5,
+    "pool": "legendary",
+    "sp": 500,
+    "spTotal": 1200,
+    "feather": 1000,
+    "bst": 225,
+    "special": { "Slashing Earth": { "sp": 500, "rarity": 5 } },
+    "skillB": { "Patience": { "sp": 400, "rarity": 5 } },
+    "skillC": { "Dark A/D Rival": { "sp": 300, "rarity": 5 } }
+  },
+  "Dimitri - Echoing Roar": {
+    "score": 460,
+    "scoreTotal": 1104,
+    "poolRarity": 5,
+    "pool": "legendary",
+    "sp": 500,
+    "spTotal": 1200,
+    "feather": 1000,
+    "bst": 225,
+    "special": { "Slashing Wind": { "sp": 500, "rarity": 5 } },
+    "skillB": { "A/S Taker Burst": { "sp": 400, "rarity": 5 } },
+    "skillC": { "Dark Beast Agility": { "sp": 300, "rarity": 5 } }
   },
   "Seiðr - Candlelit Hope": {
     "score": 318,
@@ -18202,6 +18228,21 @@
     "skillA": { "Sly Sturdy Blow": { "sp": 300, "rarity": 5 } },
     "skillB": { "Atk/Def Favor": { "sp": 300, "rarity": 5 } },
     "skillC": { "Time Pulse Arms": { "sp": 300, "rarity": 5 } }
+  },
+  "Alvíg - Past-Trekker": {
+    "score": 450,
+    "scoreTotal": 1440,
+    "poolRarity": 5,
+    "pool": "attuned",
+    "sp": 500,
+    "spTotal": 1600,
+    "feather": 1000,
+    "bst": 189,
+    "assist": { "Rally Atk/Spd+": { "sp": 400, "rarity": 5 } },
+    "special": { "Logic": { "sp": 500, "rarity": 5 } },
+    "skillB": { "Spd/Res Union": { "sp": 400, "rarity": 5 } },
+    "skillC": { "Instruct 4": { "sp": 300, "rarity": 5 } },
+    "skillX": { "Favor Echo": { "sp": 0, "rarity": 5 } }
   },
   "Céline - Love's Aroma": {
     "score": 530,
