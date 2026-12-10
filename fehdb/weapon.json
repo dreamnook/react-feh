@@ -9466,6 +9466,37 @@
       },
       "last": true
     },
+    "Caring Lance": {
+      "id": "Caring Lance",
+      "name": "疼愛妹妹的哥哥之槍",
+      "mt": 16,
+      "sp": 400,
+      "exclusive": ["Matthis - Brother to Lena"],
+      "refine": {
+        "effect": {
+          "hp": 3,
+          "name": "特效",
+          "icon": "Caring_Lance_W"
+        },
+        "atk": {
+          "hp": 5,
+          "mt": 2
+        },
+        "spd": {
+          "hp": 5,
+          "spd": 3
+        },
+        "def": {
+          "hp": 5,
+          "def": 4
+        },
+        "res": {
+          "hp": 5,
+          "res": 4
+        }
+      },
+      "last": true
+    },
     "Arcane Qiang": {
       "id": "Arcane Qiang",
       "name": "魔器・鍛造花槍",
@@ -13467,6 +13498,29 @@
       "sp": 400,
       "prev": ["Silver Axe"],
       "exclusive": ["Gustav - Sovereign Slain"],
+      "refine": {
+        "effect": {
+          "hp": 3,
+          "name": "特效",
+          "icon": "Headsman_Glitnir_W"
+        },
+        "atk": {
+          "hp": 5,
+          "mt": 2
+        },
+        "spd": {
+          "hp": 5,
+          "spd": 3
+        },
+        "def": {
+          "hp": 5,
+          "def": 4
+        },
+        "res": {
+          "hp": 5,
+          "res": 4
+        }
+      },
       "last": true
     },
     "Blazing Polearms": {
@@ -24324,6 +24378,29 @@
       "sp": 400,
       "prev": ["Adult (Cavalry)"],
       "exclusive": ["Freyr - Estival Dreams"],
+      "refine": {
+        "effect": {
+          "hp": 3,
+          "name": "特效",
+          "icon": "Raydream_Horn_W"
+        },
+        "atk": {
+          "hp": 5,
+          "mt": 2
+        },
+        "spd": {
+          "hp": 5,
+          "spd": 3
+        },
+        "def": {
+          "hp": 5,
+          "def": 4
+        },
+        "res": {
+          "hp": 5,
+          "res": 4
+        }
+      },
       "last": true
     },
     "Brightmare Horn": {
@@ -29170,6 +29247,28 @@
       "sp": 400,
       "prev": ["Thoron"],
       "exclusive": ["Ishtar - Echoing Thunder"],
+      "refine": {
+        "effect": {
+          "name": "特效",
+          "icon": "Thunder's_Mjölnir_W"
+        },
+        "atk": {
+          "hp": 2,
+          "mt": 1
+        },
+        "spd": {
+          "hp": 2,
+          "spd": 2
+        },
+        "def": {
+          "hp": 2,
+          "def": 3
+        },
+        "res": {
+          "hp": 2,
+          "res": 3
+        }
+      },
       "last": true
     },
     "True-Love Roses": {
@@ -34705,6 +34804,28 @@
       "sp": 400,
       "prev": ["Assault"],
       "exclusive": ["August - Astute Tactician"],
+      "refine": {
+        "effect": {
+          "name": "特效",
+          "icon": "Diplomacy_Staff_W"
+        },
+        "atk": {
+          "hp": 2,
+          "mt": 1
+        },
+        "spd": {
+          "hp": 2,
+          "spd": 2
+        },
+        "def": {
+          "hp": 2,
+          "def": 3
+        },
+        "res": {
+          "hp": 2,
+          "res": 3
+        }
+      },
       "last": true
     },
     "Dusk-Dawn Staff": {
