@@ -14467,6 +14467,26 @@
       "exclusive": ["Líf - Deadly Miracle"],
       "last": true
     },
+    "Disguise Axe": {
+      "id": "Disguise Axe",
+      "name": "女扮男裝的鬥士之斧",
+      "mt": 16,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Silver Axe"],
+      "exclusive": ["Mu - Young Seeker"],
+      "last": true
+    },
+    "Veteran's Axe": {
+      "id": "Veteran's Axe",
+      "name": "身經百戰的武藝之斧",
+      "mt": 16,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Silver Axe"],
+      "exclusive": ["Buccar - Demon Bear"],
+      "last": true
+    },
     "Arcane Downfall": {
       "id": "Arcane Downfall",
       "name": "魔器・絕死赫爾",
@@ -29757,6 +29777,16 @@
       "exclusive": ["Ivy - Icy Insight"],
       "last": true
     },
+    "Chosen Tome": {
+      "id": "Chosen Tome",
+      "name": "封閉救世之書",
+      "mt": 14,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Thoron"],
+      "exclusive": ["Veronica - Closing Miracle"],
+      "last": true
+    },
     "Arcane Euphoria": {
       "id": "Arcane Euphoria",
       "name": "魔器・陶醉之花",
@@ -29848,6 +29878,34 @@
       "cd": -1,
       "sp": 300,
       "prev": ["Thoron"],
+      "rearmed": true,
+      "refine": {
+        "atk": {
+          "hp": 2,
+          "mt": 1
+        },
+        "spd": {
+          "hp": 2,
+          "spd": 2
+        },
+        "def": {
+          "hp": 2,
+          "def": 3
+        },
+        "res": {
+          "hp": 2,
+          "res": 3
+        }
+      },
+      "last": true
+    },
+    "Arcane Silverhail": {
+      "id": "Arcane Silverhail",
+      "name": "魔器・銀雹之書",
+      "mt": 14,
+      "cd": -1,
+      "sp": 300,
+      "prev": ["Shine"],
       "rearmed": true,
       "refine": {
         "atk": {
@@ -34354,6 +34412,16 @@
       "sp": 400,
       "prev": ["Atlas"],
       "exclusive": ["Fimbulvetr - The Bitter End"],
+      "last": true
+    },
+    "Bluest Vihuela": {
+      "id": "Bluest Vihuela",
+      "name": "藍薔薇的比維拉琴",
+      "mt": 14,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Atlas"],
+      "exclusive": ["Olympia - Bluest of Roses"],
       "last": true
     },
     "Arcane Duck Pail": {

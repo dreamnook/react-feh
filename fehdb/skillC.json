@@ -3033,6 +3033,14 @@
     "icon": "skillC/Pulse_Follow_Con",
     "last": true
   },
+  "Thunder Pulse F": {
+    "id": "Thunder Pulse F",
+    "name": "霹靂閃電・追擊躍動",
+    "sp": 300,
+    "rules": "learner.infantry-melee",
+    "icon": "skillC/Thunder_Pulse_F",
+    "last": true
+  },
   "Infantry Pulse 1": {
     "id": "Infantry Pulse 1",
     "name": "步行之躍動1",
@@ -3160,6 +3168,14 @@
     "prev": ["Inf. Hexblade 2"],
     "rules": "learner.infantry-tome",
     "icon": "skillC/Inf._Hexblade_3",
+    "last": true
+  },
+  "Hexblade Pulse F": {
+    "id": "Hexblade Pulse F",
+    "name": "魔刃使・追擊躍動",
+    "sp": 300,
+    "rules": "learner.infantry-tome",
+    "icon": "skillC/Hexblade_Pulse_F",
     "last": true
   },
   "Inf. Null Follow 1": {
@@ -4367,6 +4383,14 @@
     "rules": "cavalry",
     "prev": ["Rouse Atk/Res 3"],
     "icon": "skillC/Truly_Inspired",
+    "last": true
+  },
+  "Truly Instigated": {
+    "id": "Truly Instigated",
+    "name": "真奮激・不治的幻煙",
+    "sp": 300,
+    "rules": "learner.cavalry-flying-not-staff",
+    "icon": "skillC/Truly_Instigated",
     "last": true
   },
   "Atk/Spd Oath 1": {

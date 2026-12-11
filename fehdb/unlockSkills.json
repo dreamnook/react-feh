@@ -729,6 +729,37 @@
       "A/S Incite Hone": 5
     }
   },
+  "Veronica - Closing Miracle": {
+    "weapon": {
+      "Thunder": 1,
+      "Elthunder": 2,
+      "Thoron": 3,
+      "Chosen Tome": 5
+    },
+    "special": {
+      "Retribution": 3,
+      "Reprisal": 4,
+      "Entombment": 5
+    },
+    "skillA": {
+      "Atk/Spd Bond 1": 2,
+      "Atk/Spd Bond 2": 3,
+      "Atk/Spd Bond 3": 4,
+      "Atk/Spd Verse": 5
+    },
+    "skillB": {
+      "Magic Gambit 1": 2,
+      "Magic Gambit 2": 3,
+      "Magic Gambit 3": 4,
+      "Demonic Shackle": 5
+    },
+    "skillC": {
+      "Fatal Smoke 1": 2,
+      "Fatal Smoke 2": 3,
+      "Fatal Smoke 3": 4,
+      "Truly Instigated": 5
+    }
+  },
   "Nifl - God of Ice": {
     "weapon": {
       "Fire Breath": 1,
@@ -36525,6 +36556,117 @@
       "Spd/Def Rein 2": 3,
       "Spd/Def Rein 3": 4,
       "S/D Crux: Con": 5
+    }
+  },
+  "Buccar - Demon Bear": {
+    "weapon": {
+      "Iron Axe": 1,
+      "Steel Axe": 2,
+      "Silver Axe": 3,
+      "Veteran's Axe": 5
+    },
+    "special": {
+      "Glowing Ember": 3,
+      "Ignis": 4
+    },
+    "skillA": {
+      "Atk/Def Prime 1": 1,
+      "Atk/Def Prime 2": 2,
+      "Atk/Def Prime 3": 4
+    },
+    "skillC": {
+      "Time's Pulse 1": 3,
+      "Time's Pulse 2": 4,
+      "Time's Pulse 3": 5
+    }
+  },
+  "Sirocco - The Fiery Wind": {
+    "weapon": {
+      "Light": 1,
+      "Ellight": 2,
+      "Shine": 3,
+      "Arcane Silverhail": 5
+    },
+    "assist": {
+      "Rally Speed": 3,
+      "Rally Up Spd": 4,
+      "Rally Up Spd+": 5
+    },
+    "special": {
+      "Night Sky": 3,
+      "Astra": 4,
+      "Comet": 5
+    },
+    "skillA": {
+      "Wind's Caprice": 5
+    },
+    "skillB": {
+      "Spd Feint 1": 2,
+      "Spd Feint 2": 3,
+      "Spd Feint 3": 4,
+      "Spd/Res Union": 5
+    },
+    "skillC": {
+      "Inf. Hexblade 1": 2,
+      "Inf. Hexblade 2": 3,
+      "Inf. Hexblade 3": 4,
+      "Hexblade Pulse F": 5
+    }
+  },
+  "Olympia - Bluest of Roses": {
+    "weapon": {
+      "Stone": 1,
+      "Elstone": 2,
+      "Atlas": 3,
+      "Bluest Vihuela": 5
+    },
+    "special": {
+      "Night Sky": 3,
+      "Astra": 4,
+      "Comet": 5
+    },
+    "skillA": {
+      "Atk/Res Bond 1": 2,
+      "Atk/Res Bond 2": 3,
+      "Atk/Res Bond 3": 4,
+      "Atk/Res Verse": 5
+    },
+    "skillB": {
+      "Competitive Zeal": 5
+    },
+    "skillC": {
+      "Time's Pulse 1": 2,
+      "Time's Pulse 2": 3,
+      "Time's Pulse 3": 4,
+      "Pulse Follow Con": 5
+    },
+    "skillX": {
+      "Demonic Echo": 5
+    }
+  },
+  "Mu - Young Seeker": {
+    "weapon": {
+      "Iron Axe": 1,
+      "Steel Axe": 2,
+      "Silver Axe": 3,
+      "Disguise Axe": 5
+    },
+    "special": {
+      "Dragon Gaze": 3,
+      "Dragon Fang": 4,
+      "Archrival": 5
+    },
+    "skillA": {
+      "Atk/Spd Ideal 1": 2,
+      "Atk/Spd Ideal 2": 3,
+      "Atk/Spd Ideal 3": 4,
+      "Swift Specter": 5
+    },
+    "skillC": {
+      "Even Tempest 1": 2,
+      "Even Tempest 2": 3,
+      "Even Tempest 3": 4,
+      "Thunder Pulse F": 5
     }
   }
 }

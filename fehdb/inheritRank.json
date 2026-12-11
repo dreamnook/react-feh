@@ -9782,6 +9782,19 @@
     "skillA": { "Atk/Def Prime 3": { "sp": 240, "rarity": 5 } },
     "skillB": { "Wary Fighter 3": { "sp": 240, "rarity": 4 } }
   },
+  "Buccar - Demon Bear": {
+    "score": 322,
+    "scoreTotal": 746,
+    "poolRarity": 3,
+    "pool": "grail",
+    "sp": 240,
+    "spTotal": 680,
+    "feather": 150,
+    "bst": 209,
+    "special": { "Ignis": { "sp": 200, "rarity": 4 } },
+    "skillA": { "Atk/Def Prime 3": { "sp": 240, "rarity": 4 } },
+    "skillC": { "Time's Pulse 3": { "sp": 240, "rarity": 5 } }
+  },
   "Raphael - Beast of Leicester": {
     "score": 322,
     "scoreTotal": 746,
@@ -13659,6 +13672,20 @@
     "skillB": { "Edged Scales": { "sp": 300, "rarity": 5 } },
     "skillC": { "Barricade": { "sp": 300, "rarity": 5 } }
   },
+  "Olympia - Bluest of Roses": {
+    "score": 450,
+    "scoreTotal": 990,
+    "poolRarity": 5,
+    "pool": "attuned",
+    "sp": 500,
+    "spTotal": 1100,
+    "feather": 1000,
+    "bst": 199,
+    "special": { "Comet": { "sp": 500, "rarity": 5 } },
+    "skillA": { "Atk/Res Verse": { "sp": 300, "rarity": 5 } },
+    "skillC": { "Pulse Follow Con": { "sp": 300, "rarity": 5 } },
+    "skillX": { "Demonic Echo": { "sp": 0, "rarity": 5 } }
+  },
   "Tibarn - Storm King": {
     "score": 450,
     "scoreTotal": 990,
@@ -15734,6 +15761,18 @@
     "skillA": { "Atk/Def Scowl 4": { "sp": 300, "rarity": 5 } },
     "skillC": { "A/R Twin N Save": { "sp": 300, "rarity": 5 } }
   },
+  "Mu - Young Seeker": {
+    "score": 500,
+    "scoreTotal": 1100,
+    "poolRarity": 5,
+    "sp": 500,
+    "spTotal": 1100,
+    "feather": 1000,
+    "bst": 214,
+    "special": { "Archrival": { "sp": 500, "rarity": 5 } },
+    "skillA": { "Swift Specter": { "sp": 300, "rarity": 5 } },
+    "skillC": { "Thunder Pulse F": { "sp": 300, "rarity": 5 } }
+  },
   "Severa - Bitter Blossom": {
     "score": 318,
     "scoreTotal": 1102,
@@ -16123,6 +16162,20 @@
     "skillA": { "A/D/R Slam": { "sp": 300, "rarity": 5 } },
     "skillB": { "Distant Breath": { "sp": 400, "rarity": 5 } },
     "skillC": { "D/R Tenet Imbue": { "sp": 300, "rarity": 5 } }
+  },
+  "Veronica - Closing Miracle": {
+    "score": 368,
+    "scoreTotal": 1104,
+    "poolRarity": 5,
+    "pool": "chosen",
+    "sp": 400,
+    "spTotal": 1200,
+    "feather": 1000,
+    "bst": 225,
+    "special": { "Reprisal": { "sp": 200, "rarity": 5 } },
+    "skillA": { "Atk/Spd Verse": { "sp": 300, "rarity": 5 } },
+    "skillB": { "Demonic Shackle": { "sp": 400, "rarity": 5 } },
+    "skillC": { "Truly Instigated": { "sp": 300, "rarity": 5 } }
   },
   "Fimbulvetr - The Bitter End": {
     "score": 460,
@@ -18243,6 +18296,20 @@
     "skillB": { "Spd/Res Union": { "sp": 400, "rarity": 5 } },
     "skillC": { "Instruct 4": { "sp": 300, "rarity": 5 } },
     "skillX": { "Favor Echo": { "sp": 0, "rarity": 5 } }
+  },
+  "Sirocco - The Fiery Wind": {
+    "score": 450,
+    "scoreTotal": 1440,
+    "poolRarity": 5,
+    "pool": "rearmed",
+    "sp": 500,
+    "spTotal": 1600,
+    "feather": 1000,
+    "bst": 199,
+    "assist": { "Rally Up Spd+": { "sp": 400, "rarity": 5 } },
+    "special": { "Comet": { "sp": 500, "rarity": 5 } },
+    "skillB": { "Spd/Res Union": { "sp": 400, "rarity": 5 } },
+    "skillC": { "Hexblade Pulse F": { "sp": 300, "rarity": 5 } }
   },
   "Céline - Love's Aroma": {
     "score": 530,

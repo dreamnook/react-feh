@@ -1103,6 +1103,14 @@
     "icon": "skillB/Fight_and_Flight",
     "last": true
   },
+  "Competitive Zeal": {
+    "id": "Competitive Zeal",
+    "name": "爭強好勝",
+    "sp": 400,
+    "exclusive": ["Olympia - Bluest of Roses"],
+    "icon": "skillB/Competitive_Zeal",
+    "last": true
+  },
   "Knock Back": {
     "id": "Knock Back",
     "name": "擊退",

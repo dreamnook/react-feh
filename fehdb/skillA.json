@@ -708,6 +708,14 @@
     "icon": "skillA/World-Changer",
     "last": true
   },
+  "Wind's Caprice": {
+    "id": "Wind's Caprice",
+    "name": "隨風",
+    "sp": 300,
+    "exclusive": ["Sirocco - The Fiery Wind"],
+    "icon": "skillA/Wind's_Caprice",
+    "last": true
+  },
   "HP 1": {
     "id": "HP 1",
     "name": "ＨＰ1",
@@ -3028,6 +3036,14 @@
     "sp": 300,
     "rules": "learner.tome-staff",
     "icon": "skillA/Atk_Spd_Verse",
+    "last": true
+  },
+  "Atk/Res Verse": {
+    "id": "Atk/Res Verse",
+    "name": "攻擊魔防的吟詠",
+    "sp": 300,
+    "rules": "learner.tome-staff",
+    "icon": "skillA/Atk_Res_Verse",
     "last": true
   },
   "Atk/Spd Push 1": {

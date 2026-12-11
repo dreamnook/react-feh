@@ -981,6 +981,15 @@
     "exclusive": ["Hector - Of Strength"],
     "last": true
   },
+  "Entombment": {
+    "id": "Entombment",
+    "name": "純正・閉界",
+    "sp": 500,
+    "cd": 5,
+    "prev": ["Reprisal"],
+    "exclusive": ["Veronica - Closing Miracle"],
+    "last": true
+  },
   "Daylight": {
     "id": "Daylight",
     "name": "黎明",

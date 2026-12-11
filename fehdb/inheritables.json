@@ -2551,6 +2551,13 @@
         "sp": 300,
         "refine": 350
       },
+      "Arcane Silverhail": {
+        "pool": { "rearmed": { "5": ["Sirocco - The Fiery Wind"] } },
+        "id": "Arcane Silverhail",
+        "name": "魔器・銀雹之書",
+        "sp": 300,
+        "refine": 350
+      },
       "Shine+": {
         "pool": { "grail": { "5": ["Oliver - Admirer of Beauty"] } },
         "id": "Shine+",
@@ -4285,7 +4292,9 @@
       "pool": {
         "#": { "5": ["Azelle - Youthful Flame"] },
         "grail": { "4": ["Seth - Silver-Sea Knight"] },
-        "rearmed": { "5": ["Robin - Onsen Tactician"] },
+        "rearmed": {
+          "5": ["Robin - Onsen Tactician", "Sirocco - The Fiery Wind"]
+        },
         "special": {
           "4": ["Ashe - Budding Chivalry", "Janaff - Treat or Talon"],
           "5": ["Lucia - Loyalty Enrobed"]
@@ -4300,7 +4309,9 @@
     "Rally Up Spd+": {
       "pool": {
         "#": { "5": ["Azelle - Youthful Flame"] },
-        "rearmed": { "5": ["Robin - Onsen Tactician"] },
+        "rearmed": {
+          "5": ["Robin - Onsen Tactician", "Sirocco - The Fiery Wind"]
+        },
         "special": {
           "5": [
             "Ashe - Budding Chivalry",
@@ -5085,10 +5096,13 @@
           "5": [
             "Alear - Casual Duelist",
             "Canis - Ill Portent",
-            "Chrom - Fell Exalt"
+            "Chrom - Fell Exalt",
+            "Sirocco - The Fiery Wind"
           ]
         },
-        "attuned": { "5": ["Leif - Sworn to Country"] },
+        "attuned": {
+          "5": ["Leif - Sworn to Country", "Olympia - Bluest of Roses"]
+        },
         "emblem": {
           "5": [
             "Lyn - Of Blazing",
@@ -5224,7 +5238,8 @@
     },
     "Comet": {
       "pool": {
-        "rearmed": { "5": ["Canis - Ill Portent"] },
+        "rearmed": { "5": ["Canis - Ill Portent", "Sirocco - The Fiery Wind"] },
+        "attuned": { "5": ["Olympia - Bluest of Roses"] },
         "aided": {
           "5": ["Lute - Limitless Curiosity", "Anna - Covert Command"]
         },
@@ -5325,6 +5340,7 @@
         "grail": { "4": ["Legion - Masked Maniac", "Zephiel - The Liberator"] },
         "legendary": { "5": ["Veronica - Princess Rising"] },
         "mythic": { "5": ["Kvasir - Seer of the Past"] },
+        "chosen": { "5": ["Veronica - Closing Miracle"] },
         "special": {
           "5": [
             "Henry - Happy Vampire",
@@ -5501,6 +5517,7 @@
             "Corrin - Dream Prince",
             "Ivy - Bewitching Ruler",
             "Baldr - Rays of Judgment",
+            "Mu - Young Seeker",
             "Byleth - Ashen Nightmare",
             "Tsubasa - Summoned Girl"
           ]
@@ -5667,7 +5684,7 @@
     },
     "Archrival": {
       "pool": {
-        "#": { "5": ["Baldr - Rays of Judgment"] },
+        "#": { "5": ["Baldr - Rays of Judgment", "Mu - Young Seeker"] },
         "attuned": { "5": ["Lachesis - Loving Sister"] },
         "entwined": {
           "5": ["Sharena - Borrowed Divinity", "Cai - Child of Ribeira"]
@@ -5889,6 +5906,7 @@
             "Gromell - Bolt Axe General",
             "Garcia - Warrior Reborn",
             "Marni - Pining for Praise",
+            "Buccar - Demon Bear",
             "Raphael - Beast of Leicester"
           ]
         },
@@ -9262,6 +9280,7 @@
         "mythic": {
           "5": ["Váli - God of Vengeance", "Gróa - Future Daughter"]
         },
+        "chosen": { "5": ["Veronica - Closing Miracle"] },
         "vista": { "5": ["Gullveig - Seer Reborn"] },
         "special": {
           "4": ["Owain - Devoted Defender"],
@@ -9343,6 +9362,7 @@
         "grail": {
           "4": ["Cecilia - Festive Instructor", "Rodrigue - Faerghus Shield"]
         },
+        "attuned": { "5": ["Olympia - Bluest of Roses"] },
         "mythic": {
           "5": [
             "Eir - Merciful Death",
@@ -9544,11 +9564,22 @@
       "rules": "tome"
     },
     "Atk/Spd Verse": {
-      "pool": { "vista": { "5": ["Gullveig - Seer Reborn"] } },
+      "pool": {
+        "chosen": { "5": ["Veronica - Closing Miracle"] },
+        "vista": { "5": ["Gullveig - Seer Reborn"] }
+      },
       "id": "Atk/Spd Verse",
       "name": "攻擊速度的吟詠",
       "sp": 300,
       "icon": "skillA/Atk_Spd_Verse",
+      "rules": "learner.tome-staff"
+    },
+    "Atk/Res Verse": {
+      "pool": { "attuned": { "5": ["Olympia - Bluest of Roses"] } },
+      "id": "Atk/Res Verse",
+      "name": "攻擊魔防的吟詠",
+      "sp": 300,
+      "icon": "skillA/Atk_Res_Verse",
       "rules": "learner.tome-staff"
     },
     "Atk/Spd Push 3": {
@@ -10929,7 +10960,8 @@
             "Ignatz - Worldly Artist",
             "Louise - Lady of Violets",
             "Alear - Dragon Youth",
-            "Alear - Dragon Child"
+            "Alear - Dragon Child",
+            "Mu - Young Seeker"
           ]
         },
         "grail": {
@@ -11162,6 +11194,7 @@
     },
     "Swift Specter": {
       "pool": {
+        "#": { "5": ["Mu - Young Seeker"] },
         "legendary": { "5": ["Alear - Awoken Divinity"] },
         "vista": { "5": ["Dietrich - Alluring Killer"] },
         "special": { "5": ["Sharena - Sea of Hope"] },
@@ -11796,7 +11829,10 @@
     },
     "Atk/Def Prime 3": {
       "pool": {
-        "grail": { "5": ["Marni - Pining for Praise"] },
+        "grail": {
+          "4": ["Buccar - Demon Bear"],
+          "5": ["Marni - Pining for Praise"]
+        },
         "special": { "5": ["Edelgard - Snowfall Future"] },
         "duo": { "5": ["Edelgard - Promising Path"] }
       },
@@ -14764,6 +14800,7 @@
     },
     "Spd Feint 3": {
       "pool": {
+        "rearmed": { "5": ["Sirocco - The Fiery Wind"] },
         "special": {
           "5": ["Tharja - Obsessive Bride", "Soren - Addled Strategist"]
         }
@@ -14805,7 +14842,10 @@
       "rules": "not.white-staff"
     },
     "Spd/Res Union": {
-      "pool": { "attuned": { "5": ["Alvíg - Past-Trekker"] } },
+      "pool": {
+        "rearmed": { "5": ["Sirocco - The Fiery Wind"] },
+        "attuned": { "5": ["Alvíg - Past-Trekker"] }
+      },
       "id": "Spd/Res Union",
       "name": "速度魔防的團結",
       "sp": 400,
@@ -16295,6 +16335,7 @@
       "pool": {
         "#": { "5": ["Byleth - Ashen Nightmare", "Tsubasa - Summoned Girl"] },
         "grail": { "5": ["Rodrigue - Faerghus Shield"] },
+        "chosen": { "5": ["Veronica - Closing Miracle"] },
         "vista": { "5": ["Gullveig - Seer Reborn"] },
         "special": { "5": ["Robin - Fated Vessel"] },
         "duo": { "5": ["Baldr - Eternal Shimmer"] }
@@ -16327,6 +16368,7 @@
     "Demonic Shackle": {
       "pool": {
         "#": { "5": ["Tsubasa - Summoned Girl"] },
+        "chosen": { "5": ["Veronica - Closing Miracle"] },
         "vista": { "5": ["Gullveig - Seer Reborn"] }
       },
       "id": "Demonic Shackle",
@@ -18886,6 +18928,7 @@
         "rearmed": { "5": ["Ginnungagap - Ruler of Nihility"] },
         "emblem": { "5": ["Sigurd - Of the Holy War"] },
         "legendary": { "5": ["Sigurd - Fated Holy Knight"] },
+        "chosen": { "5": ["Veronica - Closing Miracle"] },
         "special": {
           "5": [
             "Leo - Festival Bonds",
@@ -18945,7 +18988,8 @@
           ]
         },
         "grail": {
-          "4": ["Timerra - Trick or Meat", "Nino - Spirited Sorcerer"]
+          "4": ["Timerra - Trick or Meat", "Nino - Spirited Sorcerer"],
+          "5": ["Buccar - Demon Bear"]
         },
         "ascended": { "5": ["Ishtar - Echoing Thunder"] },
         "rearmed": {
@@ -18960,7 +19004,8 @@
           "5": [
             "Brigid - Awakened Bow",
             "Alm - Powerful Resolve",
-            "Eirika - Resolute Princess"
+            "Eirika - Resolute Princess",
+            "Olympia - Bluest of Roses"
           ]
         },
         "aided": { "5": ["Lute - Limitless Curiosity"] },
@@ -19162,12 +19207,23 @@
       "rules": "infantry"
     },
     "Pulse Follow Con": {
-      "pool": { "special": { "5": ["Tharja - Dour Cheer"] } },
+      "pool": {
+        "attuned": { "5": ["Olympia - Bluest of Roses"] },
+        "special": { "5": ["Tharja - Dour Cheer"] }
+      },
       "id": "Pulse Follow Con",
       "name": "追擊之躍動・術策",
       "sp": 300,
       "icon": "skillC/Pulse_Follow_Con",
       "rules": "infantry"
+    },
+    "Thunder Pulse F": {
+      "pool": { "#": { "5": ["Mu - Young Seeker"] } },
+      "id": "Thunder Pulse F",
+      "name": "霹靂閃電・追擊躍動",
+      "sp": 300,
+      "icon": "skillC/Thunder_Pulse_F",
+      "rules": "learner.infantry-melee"
     },
     "Infantry Pulse 3": {
       "pool": {
@@ -19257,12 +19313,21 @@
       "pool": {
         "#": { "5": ["Hubert - Sinister Servant"] },
         "grail": { "4": ["Marla - Duma's Witch"] },
+        "rearmed": { "5": ["Sirocco - The Fiery Wind"] },
         "special": { "4": ["Xane - Autumn Trickster"] }
       },
       "id": "Inf. Hexblade 3",
       "name": "步行之魔刃3",
       "sp": 240,
       "icon": "skillC/Inf._Hexblade_3",
+      "rules": "learner.infantry-tome"
+    },
+    "Hexblade Pulse F": {
+      "pool": { "rearmed": { "5": ["Sirocco - The Fiery Wind"] } },
+      "id": "Hexblade Pulse F",
+      "name": "魔刃使・追擊躍動",
+      "sp": 300,
+      "icon": "skillC/Hexblade_Pulse_F",
       "rules": "learner.infantry-tome"
     },
     "Inf. Null Follow 3": {
@@ -20424,6 +20489,14 @@
       "icon": "skillC/Truly_Inspired",
       "rules": "cavalry"
     },
+    "Truly Instigated": {
+      "pool": { "chosen": { "5": ["Veronica - Closing Miracle"] } },
+      "id": "Truly Instigated",
+      "name": "真奮激・不治的幻煙",
+      "sp": 300,
+      "icon": "skillC/Truly_Instigated",
+      "rules": "learner.cavalry-flying-not-staff"
+    },
     "Atk/Spd Oath 3": {
       "pool": {
         "#": {
@@ -20718,6 +20791,7 @@
           "5": [
             "Marth - Prince of Light",
             "Stefan - No-Man's-Blade",
+            "Mu - Young Seeker",
             "Lucia - Tireless Advisor"
           ]
         },
@@ -21545,6 +21619,14 @@
       "sp": 0,
       "icon": "skillX/Puissant_Echo",
       "rules": "learner.infantry-cavalry-flying-melee-def-dmger"
+    },
+    "Demonic Echo": {
+      "pool": { "attuned": { "5": ["Olympia - Bluest of Roses"] } },
+      "id": "Demonic Echo",
+      "name": "響・魔之精髓・枷鎖",
+      "sp": 0,
+      "icon": "skillX/Demonic_Echo",
+      "rules": "tome"
     },
     "Crux Echo": {
       "pool": { "attuned": { "5": ["Tharja - Gloomy Mage"] } },
