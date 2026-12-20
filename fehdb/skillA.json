@@ -716,6 +716,14 @@
     "icon": "skillA/Wind's_Caprice",
     "last": true
   },
+  "Amplify Magic": {
+    "id": "Amplify Magic",
+    "name": "魔力增幅",
+    "sp": 300,
+    "exclusive": ["Hong Hua - Merry Vermilion"],
+    "icon": "skillA/Amplify_Magic",
+    "last": true
+  },
   "HP 1": {
     "id": "HP 1",
     "name": "ＨＰ1",

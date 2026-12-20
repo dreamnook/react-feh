@@ -4628,6 +4628,14 @@
     "icon": "skillB/Disarm_Rumor",
     "last": true
   },
+  "Puissant Rumor": {
+    "id": "Puissant Rumor",
+    "name": "流言・超神速",
+    "sp": 400,
+    "rules": "dagger",
+    "icon": "skillB/Puissant_Rumor",
+    "last": true
+  },
   "Lull Atk/Spd 1": {
     "id": "Lull Atk/Spd 1",
     "name": "攻擊速度的靜謐1",
@@ -5007,6 +5015,15 @@
     "rules": "dragon",
     "prev": ["Dragon's Ire 3"],
     "icon": "skillB/Distant_Breath",
+    "last": true
+  },
+  "Faraway Breath": {
+    "id": "Faraway Breath",
+    "name": "遠距離吐息",
+    "sp": 400,
+    "rules": "dragon",
+    "prev": ["Dragon's Ire 3"],
+    "icon": "skillB/Faraway_Breath",
     "last": true
   },
   "Dragon Wall 1": {
@@ -6158,6 +6175,15 @@
     "icon": "skillB/Demonic_Shackle",
     "last": true
   },
+  "Demonic Raven": {
+    "id": "Demonic Raven",
+    "name": "魔之精髓・鴉",
+    "sp": 400,
+    "rules": "tome",
+    "prev": ["Magic Gambit 3"],
+    "icon": "skillB/Demonic_Raven",
+    "last": true
+  },
   "Counter Roar 1": {
     "id": "Counter Roar 1",
     "name": "反擊的咆嘯1",
@@ -6222,6 +6248,15 @@
     "prev": ["Potent 3"],
     "rules": "learner.infantry-cavalry-flying-melee-def-dmger",
     "icon": "skillB/Potent_4",
+    "last": true
+  },
+  "Puissant Squall": {
+    "id": "Puissant Squall",
+    "name": "超神速・奧義之旋風",
+    "sp": 400,
+    "rules": "learner.infantry-melee-def-dmger",
+    "prev": ["Potent 3", "Special Spiral 3"],
+    "icon": "skillB/Puissant_Squall",
     "last": true
   },
   "Laguz Friend 1": {
@@ -6428,6 +6463,15 @@
     "icon": "skillB/A_S_Taker_Burst",
     "last": true
   },
+  "A/S Taker Quell": {
+    "id": "A/S Taker Quell",
+    "name": "牽制射擊・攻速吸收",
+    "sp": 400,
+    "rules": "bow",
+    "prev": ["Seal Spd/Def 2"],
+    "icon": "skillB/A_S_Taker_Quell",
+    "last": true
+  },
   "Potent Finish": {
     "id": "Potent Finish",
     "name": "奧秘・神速",
@@ -6504,15 +6548,6 @@
     "rules": "learner.ranged-not-staff",
     "prev": ["Seal Atk/Spd 2", "Seal Def/Res 2"],
     "icon": "skillB/Dim_Smash",
-    "last": true
-  },
-  "Puissant Squall": {
-    "id": "Puissant Squall",
-    "name": "超神速・奧義之旋風",
-    "sp": 400,
-    "rules": "learner.infantry-melee-def-dmger",
-    "prev": ["Potent 3", "Special Spiral 3"],
-    "icon": "skillB/Puissant_Squall",
     "last": true
   }
 }

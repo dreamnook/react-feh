@@ -627,8 +627,7 @@
       "sp": 240,
       "prev": ["Swift Sparrow 1"],
       "rules": "not.white-staff",
-      "icon": "skillA/Swift_Sparrow_2",
-      "last": true
+      "icon": "skillA/Swift_Sparrow_2"
     },
     "Sturdy Blow 1": {
       "id": "Sturdy Blow 1",
@@ -714,6 +713,15 @@
       "rules": "not.white-staff",
       "icon": "skillA/Bracing_Blow_2",
       "last": true
+    },
+    "Sly Swift Sparrow": {
+      "id": "Sly Swift Sparrow",
+      "name": "鬼神飛燕掩擊",
+      "sp": 300,
+      "rules": "not.white-staff",
+      "prev": ["Swift Sparrow 2"],
+      "last": true,
+      "icon": "skillA/Sly_Swift_Sparrow"
     },
     "Fierce Stance 1": {
       "id": "Fierce Stance 1",
@@ -3600,6 +3608,30 @@
       "prev": ["Lull Atk/Res 2"],
       "rules": "learner.infantry-cavalry",
       "icon": "skillB/Lull_Atk_Res_3",
+      "last": true
+    },
+    "Lull Spd/Def 1": {
+      "id": "Lull Spd/Def 1",
+      "name": "速度防守的靜謐1",
+      "sp": 60,
+      "rules": "learner.infantry-cavalry",
+      "icon": "skillB/Lull_Spd_Def_1"
+    },
+    "Lull Spd/Def 2": {
+      "id": "Lull Spd/Def 2",
+      "name": "速度防守的靜謐2",
+      "sp": 120,
+      "prev": ["Lull Spd/Def 1"],
+      "rules": "learner.infantry-cavalry",
+      "icon": "skillB/Lull_Spd_Def_2"
+    },
+    "Lull Spd/Def 3": {
+      "id": "Lull Spd/Def 3",
+      "name": "速度防守的靜謐3",
+      "sp": 240,
+      "prev": ["Lull Spd/Def 2"],
+      "rules": "learner.infantry-cavalry",
+      "icon": "skillB/Lull_Spd_Def_3",
       "last": true
     },
     "Dragon's Wrath 1": {
@@ -8699,6 +8731,66 @@
       "spd": 4,
       "prev": ["Squad Ace DG 2"],
       "icon": "seal/Squad_Ace_HP_Atk_Spd_3",
+      "last": true
+    },
+    "Squad Ace DH 1": {
+      "id": "Squad Ace DH 1",
+      "name": "第１１２迷宮的霸王1",
+      "sp": 120,
+      "hp": 4,
+      "atk": 2,
+      "def": 2,
+      "icon": "seal/Squad_Ace_HP_Atk_Def_1"
+    },
+    "Squad Ace DH 2": {
+      "id": "Squad Ace DH 2",
+      "name": "第１１２迷宮的霸王2",
+      "sp": 180,
+      "hp": 5,
+      "atk": 3,
+      "def": 3,
+      "prev": ["Squad Ace DH 1"],
+      "icon": "seal/Squad_Ace_HP_Atk_Def_2"
+    },
+    "Squad Ace DH 3": {
+      "id": "Squad Ace DH 3",
+      "name": "第１１２迷宮的霸王3",
+      "sp": 240,
+      "hp": 6,
+      "atk": 4,
+      "def": 4,
+      "prev": ["Squad Ace DH 2"],
+      "icon": "seal/Squad_Ace_HP_Atk_Def_3",
+      "last": true
+    },
+    "Squad Ace DI 1": {
+      "id": "Squad Ace DI 1",
+      "name": "第１１３迷宮的霸王1",
+      "sp": 120,
+      "hp": 4,
+      "atk": 2,
+      "res": 2,
+      "icon": "seal/Squad_Ace_HP_Atk_Res_1"
+    },
+    "Squad Ace DI 2": {
+      "id": "Squad Ace DI 2",
+      "name": "第１１３迷宮的霸王2",
+      "sp": 180,
+      "hp": 5,
+      "atk": 3,
+      "res": 3,
+      "prev": ["Squad Ace DI 1"],
+      "icon": "seal/Squad_Ace_HP_Atk_Res_2"
+    },
+    "Squad Ace DI 3": {
+      "id": "Squad Ace DI 3",
+      "name": "第１１３迷宮的霸王3",
+      "sp": 240,
+      "hp": 6,
+      "atk": 4,
+      "res": 4,
+      "prev": ["Squad Ace DI 2"],
+      "icon": "seal/Squad_Ace_HP_Atk_Res_3",
       "last": true
     }
   }

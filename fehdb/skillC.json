@@ -998,6 +998,30 @@
     "icon": "skillC/In_Hel's_Name",
     "last": true
   },
+  "Goddess of Fate": {
+    "id": "Goddess of Fate",
+    "name": "命運女神",
+    "sp": 300,
+    "exclusive": ["Fortuna - Snowy Feathers"],
+    "icon": "skillC/Goddess_of_Fate",
+    "last": true
+  },
+  "Pure Dromi": {
+    "id": "Pure Dromi",
+    "name": "純正多羅米的鎖環",
+    "sp": 300,
+    "exclusive": ["Yuri - Fading Shadow"],
+    "icon": "skillC/Pure_Dromi",
+    "last": true
+  },
+  "Spirit of Crimea": {
+    "id": "Spirit of Crimea",
+    "name": "真克里米亞之心",
+    "sp": 300,
+    "exclusive": ["Elincia - Serene Heart"],
+    "icon": "skillC/Spirit_of_Crimea",
+    "last": true
+  },
   "Breath of Life 1": {
     "id": "Breath of Life 1",
     "name": "生命氣息1",

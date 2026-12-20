@@ -2815,6 +2815,13 @@
         "sp": 300,
         "refine": 350
       },
+      "Arcane Dessert": {
+        "pool": { "rearmed": { "5": ["Hong Hua - Merry Vermilion"] } },
+        "id": "Arcane Dessert",
+        "name": "魔器・冬祭的蛋糕",
+        "sp": 300,
+        "refine": 350
+      },
       "Rexcalibur+": {
         "pool": { "#": { "3": ["Soren - Shrewd Strategist"] } },
         "id": "Rexcalibur+",
@@ -3786,6 +3793,7 @@
           "5": [
             "Xander - Spring Prince",
             "Yuri - Tropical Wolf",
+            "Yuri - Fading Shadow",
             "Hríd - Resolute Prince",
             "Lucina - Future Fondness",
             "Marth - Masked Gladiator"
@@ -5096,6 +5104,7 @@
           "5": [
             "Alear - Casual Duelist",
             "Canis - Ill Portent",
+            "Hong Hua - Merry Vermilion",
             "Chrom - Fell Exalt",
             "Sirocco - The Fiery Wind"
           ]
@@ -5238,7 +5247,13 @@
     },
     "Comet": {
       "pool": {
-        "rearmed": { "5": ["Canis - Ill Portent", "Sirocco - The Fiery Wind"] },
+        "rearmed": {
+          "5": [
+            "Canis - Ill Portent",
+            "Hong Hua - Merry Vermilion",
+            "Sirocco - The Fiery Wind"
+          ]
+        },
         "attuned": { "5": ["Olympia - Bluest of Roses"] },
         "aided": {
           "5": ["Lute - Limitless Curiosity", "Anna - Covert Command"]
@@ -5426,6 +5441,7 @@
         },
         "grail": {
           "4": [
+            "Dimitri - Blessed Protector",
             "Minerva - Princess-Knight",
             "Kris - Ardent Firebrand",
             "Bernadetta - Late Hibernator",
@@ -5468,7 +5484,6 @@
             "Kagero - Beverage Ninja",
             "Shanna - Bridal Novice",
             "Tana - Frelian Starlight",
-            "Dimitri - Blessed Protector",
             "Seliph - Light's Legacy",
             "Dimitri - Stargazing Lion",
             "Camilla - Young Beauty",
@@ -5644,12 +5659,9 @@
     },
     "No Quarter": {
       "pool": {
+        "grail": { "5": ["Dimitri - Blessed Protector"] },
         "special": {
-          "5": [
-            "Dimitri - Blessed Protector",
-            "Camilla - Young Beauty",
-            "Sylvain - Spring Flingster"
-          ]
+          "5": ["Camilla - Young Beauty", "Sylvain - Spring Flingster"]
         },
         "duo": { "5": ["Sharena - Pillars of Peace"] }
       },
@@ -5972,11 +5984,16 @@
             "Gustav - Majestic Love",
             "Askr - Open Harvest",
             "Níðhöggr - Daze of Healing",
-            "Alfred - Joyous Snowdrop"
+            "Alfred - Joyous Snowdrop",
+            "Elincia - Serene Heart"
           ]
         },
         "duo": {
-          "5": ["Edelgard - Promising Path", "Edelgard - Beyond Bounds"]
+          "5": [
+            "Edelgard - Promising Path",
+            "Edelgard - Beyond Bounds",
+            "Fortuna - Snowy Feathers"
+          ]
         },
         "harmonized": {
           "5": [
@@ -6098,7 +6115,10 @@
       "rules": "dragon"
     },
     "Dragon's Briar": {
-      "pool": { "aided": { "5": ["Alear - And Sommie!"] } },
+      "pool": {
+        "aided": { "5": ["Alear - And Sommie!"] },
+        "duo": { "5": ["Fortuna - Snowy Feathers"] }
+      },
       "id": "Dragon's Briar",
       "name": "龍之炎棘",
       "sp": 500,
@@ -6108,6 +6128,7 @@
       "pool": {
         "entwined": { "5": ["Takumi - Divine Bow Prince"] },
         "vista": { "5": ["Leda - Rose of Caelus"] },
+        "special": { "5": ["Elincia - Serene Heart"] },
         "harmonized": { "5": ["Hilda - Skyward Wings"] }
       },
       "id": "Waning Shot",
@@ -7565,7 +7586,8 @@
             "Roy - Youthful Gifts",
             "Reinhardt - Lightning's Rondo",
             "Camilla - Tropical Beauty",
-            "Faye - Drawn Heartstring"
+            "Faye - Drawn Heartstring",
+            "Elincia - Serene Heart"
           ]
         }
       },
@@ -8051,7 +8073,8 @@
     "Certain Blow": {
       "pool": {
         "entwined": { "5": ["Takumi - Divine Bow Prince"] },
-        "legendary": { "5": ["Eshmel - Pale Raven Herald"] }
+        "legendary": { "5": ["Eshmel - Pale Raven Herald"] },
+        "special": { "5": ["Elincia - Serene Heart"] }
       },
       "id": "Certain Blow",
       "name": "兇鳥一擊",
@@ -10622,7 +10645,8 @@
       "pool": {
         "#": { "5": ["Tsubasa - Madcap Idol", "Tsubasa - Summoned Girl"] },
         "vista": { "5": ["Leda - Rose of Caelus"] },
-        "special": { "5": ["L'Arachel - Summer Princess"] }
+        "special": { "5": ["L'Arachel - Summer Princess"] },
+        "duo": { "5": ["Fortuna - Snowy Feathers"] }
       },
       "id": "Blade Session 3",
       "name": "刃之協奏3",
@@ -10641,7 +10665,10 @@
       "icon": "skillA/Shield_Session_3"
     },
     "Jam Session": {
-      "pool": { "#": { "5": ["Tsubasa - Summoned Girl"] } },
+      "pool": {
+        "#": { "5": ["Tsubasa - Summoned Girl"] },
+        "duo": { "5": ["Fortuna - Snowy Feathers"] }
+      },
       "id": "Jam Session",
       "name": "即興協奏",
       "sp": 300,
@@ -11789,13 +11816,13 @@
       "pool": {
         "#": { "5": ["Bernadetta - Sheltered Loner"] },
         "grail": {
-          "4": ["Claude - Golden Breeze"],
+          "4": ["Claude - Golden Breeze", "Dimitri - Blessed Protector"],
           "5": ["Haitaka - Persistent General"]
         },
         "aided": { "5": ["Anna - Covert Command"] },
         "special": {
           "5": [
-            "Dimitri - Blessed Protector",
+            "Yuri - Fading Shadow",
             "Claude - Distant Deer",
             "Malice - Blooming Blade"
           ]
@@ -11811,13 +11838,11 @@
     "Atk/Spd Prime 4": {
       "pool": {
         "#": { "5": ["Bernadetta - Sheltered Loner"] },
-        "grail": { "5": ["Claude - Golden Breeze"] },
+        "grail": {
+          "5": ["Claude - Golden Breeze", "Dimitri - Blessed Protector"]
+        },
         "special": {
-          "5": [
-            "Dimitri - Blessed Protector",
-            "Claude - Distant Deer",
-            "Malice - Blooming Blade"
-          ]
+          "5": ["Claude - Distant Deer", "Malice - Blooming Blade"]
         },
         "harmonized": { "5": ["Anna - Twice the Anna"] }
       },
@@ -11867,7 +11892,10 @@
       "rules": "learner.def-dmger"
     },
     "Atk/Spd Clear": {
-      "pool": { "aided": { "5": ["Anna - Covert Command"] } },
+      "pool": {
+        "aided": { "5": ["Anna - Covert Command"] },
+        "special": { "5": ["Yuri - Fading Shadow"] }
+      },
       "id": "Atk/Spd Clear",
       "name": "攻擊速度撤除",
       "sp": 300,
@@ -13052,6 +13080,7 @@
       "pool": {
         "#": { "3": ["Thea - Stormy Flier"], "5": ["Ashe - Chivalric Amends"] },
         "legendary": { "5": ["Shez - Sharpest Blades"] },
+        "special": { "5": ["Elincia - Serene Heart"] },
         "harmonized": { "5": ["Lyn - Earth and Sky"] }
       },
       "id": "Seal Spd/Def 2",
@@ -15098,6 +15127,7 @@
             "Flora - Polar-Perfect",
             "Yuri - Tropical Wolf",
             "Shez - Snowfield Envoy",
+            "Yuri - Fading Shadow",
             "Palla - Eldest Bun-Bun",
             "Gunnthrá - Beaming Smile",
             "Fáfnir - Fresh Ambition",
@@ -15151,6 +15181,14 @@
       "name": "解除陷阱・流言",
       "sp": 400,
       "icon": "skillB/Disarm_Rumor",
+      "rules": "dagger"
+    },
+    "Puissant Rumor": {
+      "pool": { "special": { "5": ["Yuri - Fading Shadow"] } },
+      "id": "Puissant Rumor",
+      "name": "流言・超神速",
+      "sp": 400,
+      "icon": "skillB/Puissant_Rumor",
       "rules": "dagger"
     },
     "Lull Atk/Spd 3": {
@@ -15483,6 +15521,7 @@
             "Nah - Grateful One"
           ]
         },
+        "duo": { "5": ["Fortuna - Snowy Feathers"] },
         "harmonized": {
           "5": ["Myrrh - Spring Harmony", "Nagi - Hopeful Eternity"]
         }
@@ -15522,6 +15561,14 @@
       "name": "遠距離吐息",
       "sp": 400,
       "icon": "skillB/Distant_Breath",
+      "rules": "dragon"
+    },
+    "Faraway Breath": {
+      "pool": { "duo": { "5": ["Fortuna - Snowy Feathers"] } },
+      "id": "Faraway Breath",
+      "name": "遠距離吐息",
+      "sp": 400,
+      "icon": "skillB/Faraway_Breath",
       "rules": "dragon"
     },
     "Dragon Wall 3": {
@@ -16335,6 +16382,7 @@
       "pool": {
         "#": { "5": ["Byleth - Ashen Nightmare", "Tsubasa - Summoned Girl"] },
         "grail": { "5": ["Rodrigue - Faerghus Shield"] },
+        "rearmed": { "5": ["Hong Hua - Merry Vermilion"] },
         "chosen": { "5": ["Veronica - Closing Miracle"] },
         "vista": { "5": ["Gullveig - Seer Reborn"] },
         "special": { "5": ["Robin - Fated Vessel"] },
@@ -16375,6 +16423,14 @@
       "name": "魔之精髓・枷鎖",
       "sp": 400,
       "icon": "skillB/Demonic_Shackle",
+      "rules": "tome"
+    },
+    "Demonic Raven": {
+      "pool": { "rearmed": { "5": ["Hong Hua - Merry Vermilion"] } },
+      "id": "Demonic Raven",
+      "name": "魔之精髓・鴉",
+      "sp": 400,
+      "icon": "skillB/Demonic_Raven",
       "rules": "tome"
     },
     "Counter Roar 3": {
@@ -16425,6 +16481,14 @@
       "sp": 300,
       "icon": "skillB/Potent_4",
       "rules": "learner.infantry-cavalry-flying-melee-def-dmger"
+    },
+    "Puissant Squall": {
+      "pool": { "legendary": { "5": ["Eshmel - Pale Raven Herald"] } },
+      "id": "Puissant Squall",
+      "name": "超神速・奧義之旋風",
+      "sp": 400,
+      "icon": "skillB/Puissant_Squall",
+      "rules": "learner.infantry-melee-def-dmger"
     },
     "Laguz Friend 3": {
       "pool": {
@@ -16633,6 +16697,14 @@
       "icon": "skillB/A_S_Taker_Burst",
       "rules": "learner.infantry-flying-def-dmger"
     },
+    "A/S Taker Quell": {
+      "pool": { "special": { "5": ["Elincia - Serene Heart"] } },
+      "id": "A/S Taker Quell",
+      "name": "牽制射擊・攻速吸收",
+      "sp": 400,
+      "icon": "skillB/A_S_Taker_Quell",
+      "rules": "bow"
+    },
     "Potent Finish": {
       "pool": {
         "special": {
@@ -16711,14 +16783,6 @@
       "sp": 400,
       "icon": "skillB/Dim_Smash",
       "rules": "learner.ranged-not-staff"
-    },
-    "Puissant Squall": {
-      "pool": { "legendary": { "5": ["Eshmel - Pale Raven Herald"] } },
-      "id": "Puissant Squall",
-      "name": "超神速・奧義之旋風",
-      "sp": 400,
-      "icon": "skillB/Puissant_Squall",
-      "rules": "learner.infantry-melee-def-dmger"
     }
   },
   "skillC": {
@@ -18877,7 +18941,10 @@
             "Wolf - Coyote's Loyal"
           ]
         },
-        "grail": { "5": ["Linus - Savage Dog", "Panette - Classy Brawler"] },
+        "grail": {
+          "4": ["Dimitri - Blessed Protector"],
+          "5": ["Linus - Savage Dog", "Panette - Classy Brawler"]
+        },
         "emblem": { "5": ["Lyn - Of Blazing"] },
         "legendary": { "5": ["Veronica - Princess Rising"] },
         "mythic": {
@@ -18888,11 +18955,7 @@
           ]
         },
         "special": {
-          "5": [
-            "Ursula - Royal-Blue Crow",
-            "Lapis - Mighty Bride",
-            "Dimitri - Blessed Protector"
-          ]
+          "5": ["Ursula - Royal-Blue Crow", "Lapis - Mighty Bride"]
         },
         "harmonized": { "5": ["Caeda - Sea-Blossom Pair"] }
       },
@@ -18904,18 +18967,13 @@
     },
     "Panic Smoke 4": {
       "pool": {
+        "grail": { "5": ["Dimitri - Blessed Protector"] },
         "emblem": { "5": ["Lyn - Of Blazing"] },
         "legendary": { "5": ["Veronica - Princess Rising"] },
         "mythic": {
           "5": ["Reginn - Bearing Hope", "Heiðr - Innocent Goddess"]
         },
-        "special": {
-          "5": [
-            "Ursula - Royal-Blue Crow",
-            "Lapis - Mighty Bride",
-            "Dimitri - Blessed Protector"
-          ]
-        }
+        "special": { "5": ["Ursula - Royal-Blue Crow", "Lapis - Mighty Bride"] }
       },
       "id": "Panic Smoke 4",
       "name": "恐慌的幻煙4",
@@ -18997,7 +19055,8 @@
             "Nuibaba - Mistress of Fear",
             "Ophelia - Starlit Maiden",
             "Soren - Isolated Strategist",
-            "Lysithea - Duality Prodigy"
+            "Lysithea - Duality Prodigy",
+            "Hong Hua - Merry Vermilion"
           ]
         },
         "attuned": {
@@ -19176,7 +19235,10 @@
       "rules": "infantry"
     },
     "Twofold Pulse": {
-      "pool": { "vista": { "5": ["Leda - Rose of Caelus"] } },
+      "pool": {
+        "rearmed": { "5": ["Hong Hua - Merry Vermilion"] },
+        "vista": { "5": ["Leda - Rose of Caelus"] }
+      },
       "id": "Twofold Pulse",
       "name": "初擊・追擊之躍動",
       "sp": 300,

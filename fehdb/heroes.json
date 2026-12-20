@@ -37199,6 +37199,42 @@
     "dfKey": 6,
     "vistaKey": 1
   },
+  "Elincia - Serene Heart": {
+    "id": "Elincia - Serene Heart",
+    "title": "聖夜的澄澈之心",
+    "name": "艾琳西亞",
+    "rarity": [5],
+    "colorType": "white",
+    "weaponType": "white-bow",
+    "moveType": "flying",
+    "pool": "special",
+    "appearsIn": ["Radiant Dawn"],
+    "releaseDate": "2026-12-15",
+    "stats": {
+      "5": {
+        "hp": [34, 37, 41],
+        "atk": [46, 49, 53],
+        "spd": [46, 49, 53],
+        "def": [12, 16, 19],
+        "res": [45, 48, 51]
+      },
+      "5-1": {
+        "hp": 18,
+        "atk": 10,
+        "spd": 10,
+        "def": 3,
+        "res": 13
+      }
+    },
+    "assets": ["hp", "atk", "spd"],
+    "flaws": ["def"],
+    "statMin": 199,
+    "statMax": 200,
+    "book": 11,
+    "ver": "11.0",
+    "dfKey": 9,
+    "vistaKey": 1
+  },
   "Lucia - Tireless Advisor": {
     "id": "Lucia - Tireless Advisor",
     "title": "女王的姊妹",
@@ -55374,20 +55410,34 @@
     "id": "Dimitri - Blessed Protector",
     "title": "神聖的青獅子",
     "name": "帝彌托利",
-    "rarity": [5],
+    "rarity": [5, 4],
     "colorType": "green",
     "weaponType": "green-axe",
     "moveType": "cavalry",
-    "pool": "special",
+    "pool": "grail",
     "appearsIn": ["Three Houses"],
     "releaseDate": "2023-12-14",
     "stats": {
+      "4": {
+        "hp": [35, 38, 41],
+        "atk": [42, 45, 48],
+        "spd": [40, 44, 47],
+        "def": [26, 29, 32],
+        "res": [14, 17, 20]
+      },
       "5": {
         "hp": [37, 41, 44],
         "atk": [44, 47, 51],
         "spd": [42, 46, 49],
         "def": [29, 32, 35],
         "res": [16, 19, 22]
+      },
+      "4-1": {
+        "hp": 18,
+        "atk": 8,
+        "spd": 13,
+        "def": 7,
+        "res": 3
       },
       "5-1": {
         "hp": 19,
@@ -57806,6 +57856,42 @@
     "book": 9,
     "ver": "9.7",
     "dfKey": 7,
+    "vistaKey": 1
+  },
+  "Yuri - Fading Shadow": {
+    "id": "Yuri - Fading Shadow",
+    "title": "融入聖夜的暗影",
+    "name": "尤里斯",
+    "rarity": [5],
+    "colorType": "blue",
+    "weaponType": "blue-dagger",
+    "moveType": "cavalry",
+    "pool": "special",
+    "appearsIn": ["Three Houses"],
+    "releaseDate": "2026-12-15",
+    "stats": {
+      "5": {
+        "hp": [36, 40, 43],
+        "atk": [44, 47, 50],
+        "spd": [47, 50, 54],
+        "def": [23, 27, 30],
+        "res": [29, 32, 35]
+      },
+      "5-1": {
+        "hp": 18,
+        "atk": 10,
+        "spd": 11,
+        "def": 5,
+        "res": 8
+      }
+    },
+    "assets": ["spd"],
+    "flaws": ["hp", "def"],
+    "statMin": 196,
+    "statMax": 200,
+    "book": 11,
+    "ver": "11.0",
+    "dfKey": 9,
     "vistaKey": 1
   },
   "Balthus - King of Grappling": {
@@ -63650,6 +63736,79 @@
     "flaws": ["res"],
     "statMin": 214,
     "statMax": 215,
+    "book": 11,
+    "ver": "11.0",
+    "dfKey": 9,
+    "vistaKey": 1
+  },
+  "Hong Hua - Merry Vermilion": {
+    "id": "Hong Hua - Merry Vermilion",
+    "title": "朱明的冬祭",
+    "name": "紅花",
+    "rarity": [5],
+    "colorType": "green",
+    "weaponType": "green-tome",
+    "moveType": "infantry",
+    "pool": "rearmed",
+    "appearsIn": ["Fortune's Weave"],
+    "releaseDate": "2026-12-15",
+    "stats": {
+      "5": {
+        "hp": [36, 40, 43],
+        "atk": [47, 50, 54],
+        "spd": [44, 47, 50],
+        "def": [26, 30, 33],
+        "res": [29, 32, 35]
+      },
+      "5-1": {
+        "hp": 18,
+        "atk": 11,
+        "spd": 12,
+        "def": 8,
+        "res": 6
+      }
+    },
+    "assets": ["atk"],
+    "flaws": ["hp", "def"],
+    "statMin": 199,
+    "statMax": 200,
+    "book": 11,
+    "ver": "11.0",
+    "dfKey": 9,
+    "vistaKey": 1
+  },
+  "Fortuna - Snowy Feathers": {
+    "id": "Fortuna - Snowy Feathers",
+    "title": "白銀使者們",
+    "name": "芙托娜",
+    "rarity": [5],
+    "colorType": "red",
+    "weaponType": "red-dragon",
+    "moveType": "flying",
+    "pool": "duo",
+    "bst": 225,
+    "appearsIn": ["Fortune's Weave"],
+    "releaseDate": "2026-12-15",
+    "stats": {
+      "5": {
+        "hp": [36, 40, 43],
+        "atk": [44, 47, 51],
+        "spd": [47, 50, 54],
+        "def": [43, 46, 49],
+        "res": [24, 27, 30]
+      },
+      "5-1": {
+        "hp": 18,
+        "atk": 8,
+        "spd": 11,
+        "def": 9,
+        "res": 3
+      }
+    },
+    "assets": ["atk", "spd"],
+    "flaws": ["hp"],
+    "statMin": 210,
+    "statMax": 210,
     "book": 11,
     "ver": "11.0",
     "dfKey": 9,

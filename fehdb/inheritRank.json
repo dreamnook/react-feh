@@ -4995,6 +4995,19 @@
     "skillA": { "Atk/Spd Prime 4": { "sp": 300, "rarity": 5 } },
     "skillC": { "Atk/Spd Oath 4": { "sp": 300, "rarity": 5 } }
   },
+  "Dimitri - Blessed Protector": {
+    "score": 243,
+    "scoreTotal": 534,
+    "poolRarity": 4,
+    "pool": "grail",
+    "sp": 500,
+    "spTotal": 1100,
+    "feather": 300,
+    "bst": 185,
+    "special": { "No Quarter": { "sp": 500, "rarity": 5 } },
+    "skillA": { "Atk/Spd Prime 4": { "sp": 300, "rarity": 5 } },
+    "skillC": { "Panic Smoke 4": { "sp": 300, "rarity": 5 } }
+  },
   "Bruno - Masked Reveler": {
     "score": 249,
     "scoreTotal": 534,
@@ -12021,6 +12034,19 @@
     "skillB": { "S/R Detect Aerial": { "sp": 300, "rarity": 5 } },
     "skillC": { "Shadow Rush X": { "sp": 300, "rarity": 5 } }
   },
+  "Yuri - Fading Shadow": {
+    "score": 424,
+    "scoreTotal": 901,
+    "poolRarity": 5,
+    "pool": "special",
+    "sp": 400,
+    "spTotal": 850,
+    "feather": 1000,
+    "bst": 196,
+    "assist": { "Swap": { "sp": 150, "rarity": 5 } },
+    "skillA": { "Atk/Spd Clear": { "sp": 300, "rarity": 5 } },
+    "skillB": { "Puissant Rumor": { "sp": 400, "rarity": 5 } }
+  },
   "Fjorm - Princess of Ice": {
     "score": 276,
     "scoreTotal": 902,
@@ -15385,6 +15411,19 @@
     "skillB": { "Conjuring Breath": { "sp": 400, "rarity": 5 } },
     "skillC": { "Creation Pulse": { "sp": 300, "rarity": 5 } }
   },
+  "Hong Hua - Merry Vermilion": {
+    "score": 450,
+    "scoreTotal": 1080,
+    "poolRarity": 5,
+    "pool": "rearmed",
+    "sp": 500,
+    "spTotal": 1200,
+    "feather": 1000,
+    "bst": 199,
+    "special": { "Comet": { "sp": 500, "rarity": 5 } },
+    "skillB": { "Demonic Raven": { "sp": 400, "rarity": 5 } },
+    "skillC": { "Twofold Pulse": { "sp": 300, "rarity": 5 } }
+  },
   "Shea - Guide to Bounty": {
     "score": 450,
     "scoreTotal": 1080,
@@ -16823,19 +16862,6 @@
     "skillA": { "Atk/Spd Aria": { "sp": 300, "rarity": 5 } },
     "skillC": { "Atk/Spd Liberate": { "sp": 300, "rarity": 5 } }
   },
-  "Dimitri - Blessed Protector": {
-    "score": 530,
-    "scoreTotal": 1166,
-    "poolRarity": 5,
-    "pool": "special",
-    "sp": 500,
-    "spTotal": 1100,
-    "feather": 1000,
-    "bst": 185,
-    "special": { "No Quarter": { "sp": 500, "rarity": 5 } },
-    "skillA": { "Atk/Spd Prime 4": { "sp": 300, "rarity": 5 } },
-    "skillC": { "Panic Smoke 4": { "sp": 300, "rarity": 5 } }
-  },
   "Claude - Distant Deer": {
     "score": 530,
     "scoreTotal": 1166,
@@ -17721,6 +17747,19 @@
     "skillA": { "Divine Specter": { "sp": 300, "rarity": 5 } },
     "skillB": { "Heavenly Soar": { "sp": 400, "rarity": 5 } }
   },
+  "Elincia - Serene Heart": {
+    "score": 530,
+    "scoreTotal": 1272,
+    "poolRarity": 5,
+    "pool": "special",
+    "sp": 500,
+    "spTotal": 1200,
+    "feather": 1000,
+    "bst": 199,
+    "special": { "Waning Shot": { "sp": 500, "rarity": 5 } },
+    "skillA": { "Certain Blow": { "sp": 300, "rarity": 5 } },
+    "skillB": { "A/S Taker Quell": { "sp": 400, "rarity": 5 } }
+  },
   "Goldmary - Darling Demon": {
     "score": 530,
     "scoreTotal": 1272,
@@ -17837,6 +17876,19 @@
     "special": { "Wind Edge": { "sp": 500, "rarity": 5 } },
     "skillB": { "Pegasus Skies": { "sp": 400, "rarity": 5 } },
     "skillC": { "S/D Crux: Con": { "sp": 300, "rarity": 5 } }
+  },
+  "Fortuna - Snowy Feathers": {
+    "score": 530,
+    "scoreTotal": 1272,
+    "poolRarity": 5,
+    "pool": "duo",
+    "sp": 500,
+    "spTotal": 1200,
+    "feather": 1000,
+    "bst": 225,
+    "special": { "Dragon's Briar": { "sp": 500, "rarity": 5 } },
+    "skillA": { "Jam Session": { "sp": 300, "rarity": 5 } },
+    "skillB": { "Faraway Breath": { "sp": 400, "rarity": 5 } }
   },
   "Byleth - Proven Professor": {
     "score": 500,

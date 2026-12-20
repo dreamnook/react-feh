@@ -18701,6 +18701,16 @@
       "exclusive": ["Takumi - Divine Bow Prince"],
       "last": true
     },
+    "Royal Frost Bow": {
+      "id": "Royal Frost Bow",
+      "name": "女王的冬祭之弓",
+      "mt": 14,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Silver Bow"],
+      "exclusive": ["Elincia - Serene Heart"],
+      "last": true
+    },
     "Arcane Náströnd": {
       "id": "Arcane Náströnd",
       "name": "魔器納斯特隆德",
@@ -21941,6 +21951,16 @@
       "sp": 400,
       "prev": ["Silver Dagger"],
       "exclusive": ["Anna - Covert Command"],
+      "last": true
+    },
+    "Moonlit Yule Bell": {
+      "id": "Moonlit Yule Bell",
+      "name": "寒月的聖夜之鐘",
+      "mt": 14,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Silver Dagger"],
+      "exclusive": ["Yuri - Fading Shadow"],
       "last": true
     },
     "Arcane Void": {
@@ -32744,6 +32764,34 @@
       },
       "last": true
     },
+    "Arcane Dessert": {
+      "id": "Arcane Dessert",
+      "name": "魔器・冬祭的蛋糕",
+      "mt": 14,
+      "cd": -1,
+      "sp": 300,
+      "prev": ["Rexcalibur"],
+      "rearmed": true,
+      "refine": {
+        "atk": {
+          "hp": 2,
+          "mt": 1
+        },
+        "spd": {
+          "hp": 2,
+          "spd": 2
+        },
+        "def": {
+          "hp": 2,
+          "def": 3
+        },
+        "res": {
+          "hp": 2,
+          "res": 3
+        }
+      },
+      "last": true
+    },
     "Wind": {
       "id": "Wind",
       "name": "烈風",
@@ -37723,6 +37771,16 @@
       "sp": 400,
       "prev": ["Flametongue"],
       "exclusive": ["Rhea - The Final Child"],
+      "last": true
+    },
+    "Fated Salvation": {
+      "id": "Fated Salvation",
+      "name": "命運與救世的聖具",
+      "mt": 16,
+      "cd": -1,
+      "sp": 400,
+      "prev": ["Flametongue"],
+      "exclusive": ["Fortuna - Snowy Feathers"],
       "last": true
     },
     "Arcane Grima": {
